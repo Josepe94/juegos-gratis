@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:01:09.196Z",
+  "updated": "2026-11-29T04:01:08.742Z",
   "items": [
     {
       "id": "gamerpower:3860",
@@ -393,6 +393,29 @@
       ],
       "rating": 4.1,
       "ratingCount": 18476,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.tapuniverse.videocompressor",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Compress Video - Resize Video",
+      "description": "¡Un poderoso compresor de video que puede reducir el tamaño del video sin pérdida de calidad!",
+      "developer": "TAPUNIVERSE",
+      "url": "https://play.google.com/store/apps/details?id=com.tapuniverse.videocompressor",
+      "image": "https://play-lh.googleusercontent.com/9cr3OZdGRyLUxMNGRcXwxWERp93ZWf5oPunSfNiwhAU1ZFGXnuwnuH0O8LRU55TIGeTkZRLuXqtcQsp7KaqK_JA",
+      "originalPrice": 3.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.7,
+      "ratingCount": 2473,
       "verified": true
     },
     {

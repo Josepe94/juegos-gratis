@@ -71,9 +71,10 @@
     "gamerpower:3863|active",
     "gamerpower:3861|active",
     "googleplay:com.TheLonelyDeveloper.TheLonelyHacker|active",
-    "googleplay:com.imcrazy.ds2|active"
+    "googleplay:com.imcrazy.ds2|active",
+    "googleplay:com.tapuniverse.videocompressor|active"
   ],
-  "posts": 72,
+  "posts": 73,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -506,7 +507,13 @@
       "title": "Dungeon Shooter : Dark Temple",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-11-29T04:01:07.241Z",
+      "title": "Compress Video - Resize Video",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-11-29T03:01:09.196Z"
+  "lastRun": "2026-11-29T04:01:08.742Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:01:03.545Z",
+  "updated": "2026-11-29T01:59:19.524Z",
   "items": [
     {
       "id": "gamerpower:3860",
@@ -348,6 +348,29 @@
       "platforms": [
         "PC"
       ]
+    },
+    {
+      "id": "googleplay:com.imcrazy.ds2",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Dungeon Shooter : Dark Temple",
+      "description": "Un juego FPS y RPG de estilo retro.",
+      "developer": "IMCrazy",
+      "url": "https://play.google.com/store/apps/details?id=com.imcrazy.ds2",
+      "image": "https://play-lh.googleusercontent.com/xRWlKRUadQi8IkaC4eh0wVNDo9cY21j589gCuGBYgI6h8g9cunTdMB3mrvsQXnd97AYg0RyXFa3lotQ8tqfZ-g",
+      "originalPrice": 2.09,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.5,
+      "ratingCount": 31268,
+      "verified": true
     },
     {
       "id": "googleplay:com.TheLonelyDeveloper.TheLonelyHacker",

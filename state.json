@@ -70,9 +70,10 @@
     "gamerpower:3862|active",
     "gamerpower:3863|active",
     "gamerpower:3861|active",
-    "googleplay:com.TheLonelyDeveloper.TheLonelyHacker|active"
+    "googleplay:com.TheLonelyDeveloper.TheLonelyHacker|active",
+    "googleplay:com.imcrazy.ds2|active"
   ],
-  "posts": 71,
+  "posts": 72,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -499,7 +500,13 @@
       "title": "El Hacker Solitario",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-11-29T01:59:18.023Z",
+      "title": "Dungeon Shooter : Dark Temple",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-11-29T01:01:03.545Z"
+  "lastRun": "2026-11-29T01:59:19.524Z"
 }

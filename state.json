@@ -72,9 +72,10 @@
     "gamerpower:3861|active",
     "googleplay:com.TheLonelyDeveloper.TheLonelyHacker|active",
     "googleplay:com.imcrazy.ds2|active",
-    "googleplay:com.tapuniverse.videocompressor|active"
+    "googleplay:com.tapuniverse.videocompressor|active",
+    "gamerpower:3865|active"
   ],
-  "posts": 73,
+  "posts": 74,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -513,7 +514,13 @@
       "title": "Compress Video - Resize Video",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-11-29T19:01:14.090Z",
+      "title": "OUTBREAK BREAKER",
+      "store": "itch.io",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-11-29T18:01:02.455Z"
+  "lastRun": "2026-11-29T19:01:15.590Z"
 }

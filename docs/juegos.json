@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:01:05.793Z",
+  "updated": "2026-11-30T06:01:17.628Z",
   "items": [
     {
       "id": "gamerpower:3860",
@@ -393,29 +393,6 @@
       ],
       "rating": 4.5,
       "ratingCount": 31270,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.TheLonelyDeveloper.TheLonelyHacker",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "El Hacker Solitario",
-      "description": "¿Alguna vez quisiste sentirte como un hacker? Bienvenido a The Lonely Hacker!",
-      "developer": "The Lonely Developer Studios - Spain",
-      "url": "https://play.google.com/store/apps/details?id=com.TheLonelyDeveloper.TheLonelyHacker",
-      "image": "https://play-lh.googleusercontent.com/7fTm_uFpPlusPfgoF-3V0DRA7-bK5gfdUxoBq6dSa0b9GZTPB8yGP2qY_bH1UrOPHWP5B2EJ7jsRqK-elrTTxvg",
-      "originalPrice": 2.99,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.1,
-      "ratingCount": 18483,
       "verified": true
     },
     {

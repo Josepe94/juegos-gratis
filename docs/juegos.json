@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:01:06.364Z",
+  "updated": "2026-11-30T04:01:06.362Z",
   "items": [
     {
       "id": "gamerpower:3860",
@@ -462,29 +462,6 @@
       ],
       "rating": 4.7,
       "ratingCount": 2475,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.southernstars.orbitrack",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Orbitrack",
-      "description": "¡Tu guía para miles de satélites y naves espaciales en órbita alrededor de la Tierra!",
-      "developer": "Southern Stars",
-      "url": "https://play.google.com/store/apps/details?id=com.southernstars.orbitrack",
-      "image": "https://play-lh.googleusercontent.com/JdF8wuxuWNXMa8MSbh8Ot6HDqv2o2e9pa8aagGPhFElH5IWyWAF1VcWKCrIcARPf_4g4pR77pgPtbvGuFZGXUQ",
-      "originalPrice": 8.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.1,
-      "ratingCount": 919,
       "verified": true
     }
   ]

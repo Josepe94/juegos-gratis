@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:01:08.980Z",
+  "updated": "2026-11-30T00:01:09.483Z",
   "items": [
     {
       "id": "gamerpower:3860",
@@ -67,6 +67,27 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:2109",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Tim-Tim 2: The Almighty Gnome",
+      "description": "Score Tim-Tim 2: The Almighty Gnome for free on itch.io! Tim-Tim 2: The Almighty Gnome is a 2d adventure game with over 100 maps to explore.",
+      "url": "https://spoonweaver.itch.io/tim-tim-2-the-almighty-gnome",
+      "image": "https://www.gamerpower.com/offers/1b/63a7d58806279.jpg",
+      "originalPrice": 3.99,
+      "currency": "USD",
+      "worthText": "$3.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-07-02T09:13:34.000Z",
+      "endDate": "2026-12-02T23:59:01.000Z",
+      "platforms": [
+        "PC"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
       "verified": true
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:01:11.556Z",
+  "updated": "2026-12-01T08:01:05.193Z",
   "items": [
     {
       "id": "gamerpower:3865",
@@ -22,6 +22,27 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:2109",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Tim-Tim 2: The Almighty Gnome",
+      "description": "Score Tim-Tim 2: The Almighty Gnome for free on itch.io! Tim-Tim 2: The Almighty Gnome is a 2d adventure game with over 100 maps to explore.",
+      "url": "https://spoonweaver.itch.io/tim-tim-2-the-almighty-gnome",
+      "image": "https://www.gamerpower.com/offers/1b/63a7d58806279.jpg",
+      "originalPrice": 3.99,
+      "currency": "USD",
+      "worthText": "$3.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-07-02T09:13:34.000Z",
+      "endDate": "2026-12-02T23:59:01.000Z",
+      "platforms": [
+        "PC"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
       "verified": true
     },
     {
@@ -265,6 +286,29 @@
       "verified": true
     },
     {
+      "id": "gamerpower:2204",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Dual Chroma: Academy Carols",
+      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
+      "url": "https://galengames.itch.io/academy-carols",
+      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+      "originalPrice": 2,
+      "currency": "USD",
+      "worthText": "$2.00",
+      "type": "game",
+      "status": "active",
+      "startDate": "2023-01-17T20:26:51.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
       "source": "epic",
       "store": "Epic Games Store",
@@ -303,30 +347,7 @@
         "Android"
       ],
       "rating": 4.2,
-      "ratingCount": 33101,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.avalar.athree.epl.gp",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Avalar: Shadow War Premium",
-      "description": "Juego de rol y arena de fantasía épica",
-      "developer": "Enigma Publishing Limited",
-      "url": "https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp",
-      "image": "https://play-lh.googleusercontent.com/8b091nooci8LagEIhwXN0K-IBZ44aq86eE7jTVTm2uAmZvr99FpHhkWiSHki_ev4gxckCyJaqnxdtPhUxLAkmg",
-      "originalPrice": 0.99,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.2,
-      "ratingCount": 8201,
+      "ratingCount": 33100,
       "verified": true
     },
     {

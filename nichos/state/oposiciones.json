@@ -86,9 +86,12 @@
   "boe:BOE-A-2026-25047",
   "boe:BOE-A-2026-25055",
   "borm:https://www.borm.es/services/anuncio/846596/pdf",
-  "borm:https://www.borm.es/services/anuncio/846607/pdf"
+  "borm:https://www.borm.es/services/anuncio/846607/pdf",
+  "borm:https://www.borm.es/services/anuncio/846615/pdf",
+  "borm:https://www.borm.es/services/anuncio/846616/pdf",
+  "borm:https://www.borm.es/services/anuncio/846618/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-11-30T23:01:03.893Z"
+ "lastRun": "2026-12-01T00:01:11.295Z"
 }

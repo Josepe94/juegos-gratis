@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:01:05.371Z",
+  "updated": "2026-12-01T07:01:11.556Z",
   "items": [
     {
       "id": "gamerpower:3865",
@@ -22,27 +22,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:2109",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Tim-Tim 2: The Almighty Gnome",
-      "description": "Score Tim-Tim 2: The Almighty Gnome for free on itch.io! Tim-Tim 2: The Almighty Gnome is a 2d adventure game with over 100 maps to explore.",
-      "url": "https://spoonweaver.itch.io/tim-tim-2-the-almighty-gnome",
-      "image": "https://www.gamerpower.com/offers/1b/63a7d58806279.jpg",
-      "originalPrice": 3.99,
-      "currency": "USD",
-      "worthText": "$3.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-07-02T09:13:34.000Z",
-      "endDate": "2026-12-02T23:59:01.000Z",
-      "platforms": [
-        "PC"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
       "verified": true
     },
     {
@@ -283,29 +262,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/leaper-pc-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:2204",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Dual Chroma: Academy Carols",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-      "url": "https://galengames.itch.io/academy-carols",
-      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "originalPrice": 2,
-      "currency": "USD",
-      "worthText": "$2.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2023-01-17T20:26:51.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "verified": true
     },
     {

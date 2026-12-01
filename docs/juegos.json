@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:01:05.758Z",
+  "updated": "2026-12-01T19:07:23.266Z",
   "items": [
     {
       "id": "gamerpower:3865",
@@ -22,27 +22,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:2109",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Tim-Tim 2: The Almighty Gnome",
-      "description": "Score Tim-Tim 2: The Almighty Gnome for free on itch.io! Tim-Tim 2: The Almighty Gnome is a 2d adventure game with over 100 maps to explore.",
-      "url": "https://spoonweaver.itch.io/tim-tim-2-the-almighty-gnome",
-      "image": "https://www.gamerpower.com/offers/1b/63a7d58806279.jpg",
-      "originalPrice": 3.99,
-      "currency": "USD",
-      "worthText": "$3.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-07-02T09:13:34.000Z",
-      "endDate": "2026-12-02T23:59:01.000Z",
-      "platforms": [
-        "PC"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
       "verified": true
     },
     {
@@ -84,29 +63,6 @@
         "Itch.io"
       ],
       "sourceUrl": "https://www.gamerpower.com/n-a",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3863",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Lonely in the Winter",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "url": "https://soyer.itch.io/lonely-in-the-winter",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:24:43.000Z",
-      "endDate": "2026-12-06T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
       "verified": true
     },
     {
@@ -370,7 +326,7 @@
         "Android"
       ],
       "rating": 4.6,
-      "ratingCount": 1894,
+      "ratingCount": 1893,
       "verified": true
     },
     {

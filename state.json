@@ -74,9 +74,12 @@
     "googleplay:com.imcrazy.ds2|active",
     "googleplay:com.tapuniverse.videocompressor|active",
     "gamerpower:3865|active",
-    "googleplay:com.avalar.athree.epl.gp|active"
+    "googleplay:com.avalar.athree.epl.gp|active",
+    "googleplay:com.unimob.stickman.master.shadow.premium|active",
+    "googleplay:com.tapuniverse.videostabilizer|active",
+    "googleplay:com.anogames.WordTowerPremiumPuzzle|active"
   ],
-  "posts": 75,
+  "posts": 78,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -527,7 +530,25 @@
       "title": "Avalar: Shadow War Premium",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-01T01:51:14.981Z",
+      "title": "Stickman Master Premium",
+      "store": "Google Play",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-01T01:51:17.023Z",
+      "title": "Stabilize Video: Stable Video",
+      "store": "Google Play",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-01T01:51:18.929Z",
+      "title": "Word Tower - Premium Puzzle",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-01T01:01:07.033Z"
+  "lastRun": "2026-12-01T01:51:20.429Z"
 }

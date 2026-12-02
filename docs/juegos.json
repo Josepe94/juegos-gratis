@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:01:14.325Z",
+  "updated": "2026-12-02T06:01:11.132Z",
   "items": [
     {
       "id": "gamerpower:3865",
@@ -370,7 +370,7 @@
         "Android"
       ],
       "rating": 4.6,
-      "ratingCount": 1895,
+      "ratingCount": 1896,
       "verified": true
     },
     {
@@ -394,6 +394,29 @@
       ],
       "rating": 4.1,
       "ratingCount": 934,
+      "verified": true
+    },
+    {
+      "id": "googleplay:se.virtualtrainer.kettlebell",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Stark Kettlebell",
+      "description": "51 ejercicios de kettlebell en vídeo HD. Crea rutinas y síguelas.",
+      "developer": "Postra AB",
+      "url": "https://play.google.com/store/apps/details?id=se.virtualtrainer.kettlebell",
+      "image": "https://play-lh.googleusercontent.com/rbnEvR_lUavxXP0_j4R9UUzdNZZaqLLKaYLprHhVpfDxxnbHD-CcaBTt0i69jV36BuUKTszmPqcNUmOwDEQUpA",
+      "originalPrice": 4.99,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 861,
       "verified": true
     }
   ]

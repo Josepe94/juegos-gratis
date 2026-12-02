@@ -77,9 +77,10 @@
     "googleplay:com.avalar.athree.epl.gp|active",
     "googleplay:com.unimob.stickman.master.shadow.premium|active",
     "googleplay:com.tapuniverse.videostabilizer|active",
-    "googleplay:com.anogames.WordTowerPremiumPuzzle|active"
+    "googleplay:com.anogames.WordTowerPremiumPuzzle|active",
+    "googleplay:se.virtualtrainer.kettlebell|active"
   ],
-  "posts": 78,
+  "posts": 79,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -548,7 +549,13 @@
       "title": "Word Tower - Premium Puzzle",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-02T06:01:09.631Z",
+      "title": "Stark Kettlebell",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-02T05:01:14.325Z"
+  "lastRun": "2026-12-02T06:01:11.132Z"
 }

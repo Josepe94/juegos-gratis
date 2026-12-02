@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:01:31.738Z",
+  "updated": "2026-12-02T01:01:05.096Z",
   "items": [
     {
       "id": "gamerpower:3865",
@@ -87,6 +87,29 @@
       "verified": true
     },
     {
+      "id": "gamerpower:3863",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Lonely in the Winter",
+      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
+      "url": "https://soyer.itch.io/lonely-in-the-winter",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:24:43.000Z",
+      "endDate": "2026-12-06T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
+      "verified": true
+    },
+    {
       "id": "gamerpower:3861",
       "source": "gamerpower",
       "store": "itch.io",
@@ -109,6 +132,28 @@
       "verified": true
     },
     {
+      "id": "gamerpower:3334",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Mysterious House",
+      "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+      "url": "https://freebies.indiegala.com/mysterious-house",
+      "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+      "originalPrice": 0.99,
+      "currency": "USD",
+      "worthText": "$0.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T08:53:52.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
+      "verified": true
+    },
+    {
       "id": "gamerpower:3346",
       "source": "gamerpower",
       "store": "IndieGala",
@@ -128,6 +173,50 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3340",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "ANCIENT EVIL",
+      "description": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
+      "url": "https://freebies.indiegala.com/ancient-evil",
+      "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+      "originalPrice": 4.99,
+      "currency": "USD",
+      "worthText": "$4.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-26T11:04:23.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3331",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Last Room",
+      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+      "url": "https://freebies.indiegala.com/last-room",
+      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-19T11:58:10.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
       "verified": true
     },
     {

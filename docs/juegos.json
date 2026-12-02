@@ -1,29 +1,6 @@
 {
-  "updated": "2026-12-02T20:01:23.894Z",
+  "updated": "2026-12-02T21:01:09.930Z",
   "items": [
-    {
-      "id": "gamerpower:3865",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "OUTBREAK BREAKER",
-      "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
-      "url": "https://hallangmallang.itch.io/outbreak-breaker",
-      "image": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
-      "originalPrice": 3.99,
-      "currency": "USD",
-      "worthText": "$3.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-29T13:24:01.000Z",
-      "endDate": "2026-12-02T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
-      "verified": true
-    },
     {
       "id": "gamerpower:2109",
       "source": "gamerpower",
@@ -393,7 +370,7 @@
         "Android"
       ],
       "rating": 4.6,
-      "ratingCount": 1898,
+      "ratingCount": 1899,
       "verified": true
     },
     {

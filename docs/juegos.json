@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T19:01:09.743Z",
+  "updated": "2026-12-02T20:01:23.894Z",
   "items": [
     {
       "id": "gamerpower:3865",
@@ -107,6 +107,29 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3863",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Lonely in the Winter",
+      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
+      "url": "https://soyer.itch.io/lonely-in-the-winter",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:24:43.000Z",
+      "endDate": "2026-12-06T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
       "verified": true
     },
     {
@@ -286,6 +309,29 @@
       "verified": true
     },
     {
+      "id": "gamerpower:2204",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Dual Chroma: Academy Carols",
+      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
+      "url": "https://galengames.itch.io/academy-carols",
+      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+      "originalPrice": 2,
+      "currency": "USD",
+      "worthText": "$2.00",
+      "type": "game",
+      "status": "active",
+      "startDate": "2023-01-17T20:26:51.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
       "source": "epic",
       "store": "Epic Games Store",
@@ -324,7 +370,7 @@
         "Android"
       ],
       "rating": 4.2,
-      "ratingCount": 33105,
+      "ratingCount": 33106,
       "verified": true
     },
     {

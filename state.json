@@ -78,9 +78,10 @@
     "googleplay:com.unimob.stickman.master.shadow.premium|active",
     "googleplay:com.tapuniverse.videostabilizer|active",
     "googleplay:com.anogames.WordTowerPremiumPuzzle|active",
-    "googleplay:se.virtualtrainer.kettlebell|active"
+    "googleplay:se.virtualtrainer.kettlebell|active",
+    "gamerpower:3866|active"
   ],
-  "posts": 79,
+  "posts": 80,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -555,7 +556,13 @@
       "title": "Stark Kettlebell",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-02T15:01:17.576Z",
+      "title": "Overclocked: A History of Violence",
+      "store": "GOG",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-02T14:01:14.325Z"
+  "lastRun": "2026-12-02T15:01:19.077Z"
 }

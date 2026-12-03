@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:01:13.409Z",
+  "updated": "2026-12-03T18:01:10.287Z",
   "items": [
     {
       "id": "gamerpower:3862",
@@ -174,6 +174,28 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3331",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Last Room",
+      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+      "url": "https://freebies.indiegala.com/last-room",
+      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-19T11:58:10.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
       "verified": true
     },
     {

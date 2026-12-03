@@ -85,9 +85,10 @@
     "googleplay:bass.equalizer.pro|active",
     "googleplay:com.watchfacestudio.awfpolar|active",
     "googleplay:music.bassbooster.equalizer.pay|active",
-    "googleplay:dj.mixer.pro|active"
+    "googleplay:dj.mixer.pro|active",
+    "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297|active"
   ],
-  "posts": 86,
+  "posts": 87,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -604,7 +605,13 @@
       "title": "DJ Mixer PRO - DJ de Música",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-03T16:01:13.789Z",
+      "title": "Strange Antiquities",
+      "store": "Epic Games Store",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-03T15:01:15.630Z"
+  "lastRun": "2026-12-03T16:01:15.290Z"
 }

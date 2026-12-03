@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-03T15:01:15.630Z",
+  "updated": "2026-12-03T16:01:15.290Z",
   "items": [
-    {
-      "id": "epic:7e95faaa77054b80828dd7d64bbeb4ff:f0a333114190492c84a9decd2bb43875",
-      "source": "epic",
-      "store": "Epic Games Store",
-      "title": "Bread and Fred",
-      "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-      "url": "https://store.epicgames.com/es-ES/p/bread-and-fred-1db362",
-      "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-      "originalPrice": 13.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-26T16:00:00.000Z",
-      "endDate": "2026-12-03T16:00:00.000Z",
-      "platforms": [
-        "PC"
-      ]
-    },
     {
       "id": "gamerpower:3862",
       "source": "gamerpower",
@@ -89,26 +70,23 @@
       "verified": true
     },
     {
-      "id": "gamerpower:3861",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Rulebound",
-      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-      "url": "https://garagemonke.itch.io/rulebound",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-      "originalPrice": 6.99,
-      "currency": "USD",
-      "worthText": "$6.99",
+      "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
+      "source": "epic",
+      "store": "Epic Games Store",
+      "title": "Strange Antiquities",
+      "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+      "url": "https://store.epicgames.com/es-ES/p/strange-antiquities-e37660",
+      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+      "originalPrice": 16.19,
+      "currency": "EUR",
+      "worthText": null,
       "type": "game",
       "status": "active",
-      "startDate": "2026-11-27T18:10:28.000Z",
-      "endDate": "2026-12-31T23:59:00.000Z",
+      "startDate": "2026-12-03T16:00:00.000Z",
+      "endDate": "2026-12-10T16:00:00.000Z",
       "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "verified": true
+        "PC"
+      ]
     },
     {
       "id": "gamerpower:3334",
@@ -286,25 +264,6 @@
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "verified": true
-    },
-    {
-      "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
-      "source": "epic",
-      "store": "Epic Games Store",
-      "title": "Strange Antiquities",
-      "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
-      "url": "https://store.epicgames.com/es-ES/p/strange-antiquities-e37660",
-      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-      "originalPrice": 16.19,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "game",
-      "status": "upcoming",
-      "startDate": "2026-12-03T16:00:00.000Z",
-      "endDate": "2026-12-10T16:00:00.000Z",
-      "platforms": [
-        "PC"
-      ]
     },
     {
       "id": "googleplay:music.bassbooster.equalizer.pay",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:01:10.760Z",
+  "updated": "2026-12-03T09:01:09.291Z",
   "items": [
     {
       "id": "epic:7e95faaa77054b80828dd7d64bbeb4ff:f0a333114190492c84a9decd2bb43875",
@@ -19,6 +19,28 @@
       "platforms": [
         "PC"
       ]
+    },
+    {
+      "id": "gamerpower:3862",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Ba Bị",
+      "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
+      "url": "https://babi-electric.itch.io/ba-bi",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
+      "originalPrice": 4.99,
+      "currency": "USD",
+      "worthText": "$4.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:20:04.000Z",
+      "endDate": "2026-12-04T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/n-a",
+      "verified": true
     },
     {
       "id": "gamerpower:3866",
@@ -41,29 +63,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3863",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Lonely in the Winter",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "url": "https://soyer.itch.io/lonely-in-the-winter",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:24:43.000Z",
-      "endDate": "2026-12-06T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
       "verified": true
     },
     {

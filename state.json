@@ -86,9 +86,10 @@
     "googleplay:com.watchfacestudio.awfpolar|active",
     "googleplay:music.bassbooster.equalizer.pay|active",
     "googleplay:dj.mixer.pro|active",
-    "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297|active"
+    "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297|active",
+    "gamerpower:1294|active"
   ],
-  "posts": 87,
+  "posts": 88,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -611,7 +612,13 @@
       "title": "Strange Antiquities",
       "store": "Epic Games Store",
       "status": "active"
+    },
+    {
+      "at": "2026-12-03T19:01:27.899Z",
+      "title": "Die Young",
+      "store": "IndieGala",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-03T18:05:17.258Z"
+  "lastRun": "2026-12-03T19:01:29.399Z"
 }

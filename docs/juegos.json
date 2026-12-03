@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:05:17.258Z",
+  "updated": "2026-12-03T19:01:29.399Z",
   "items": [
     {
       "id": "gamerpower:3862",
@@ -47,29 +47,6 @@
       "verified": true
     },
     {
-      "id": "gamerpower:3863",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Lonely in the Winter",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "url": "https://soyer.itch.io/lonely-in-the-winter",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:24:43.000Z",
-      "endDate": "2026-12-06T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
-      "verified": true
-    },
-    {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
       "source": "epic",
       "store": "Epic Games Store",
@@ -108,6 +85,28 @@
         "Itch.io"
       ],
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:1294",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Die Young",
+      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
+      "url": "https://freebies.indiegala.com/die-young",
+      "image": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+      "originalPrice": 19.99,
+      "currency": "USD",
+      "worthText": "$19.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-03T13:09:24.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/die-young",
       "verified": true
     },
     {

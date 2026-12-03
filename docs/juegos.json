@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:01:09.209Z",
+  "updated": "2026-12-03T07:01:32.351Z",
   "items": [
     {
       "id": "epic:7e95faaa77054b80828dd7d64bbeb4ff:f0a333114190492c84a9decd2bb43875",
@@ -63,29 +63,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3863",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Lonely in the Winter",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "url": "https://soyer.itch.io/lonely-in-the-winter",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:24:43.000Z",
-      "endDate": "2026-12-06T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
       "verified": true
     },
     {
@@ -307,18 +284,64 @@
       ]
     },
     {
-      "id": "googleplay:com.unimob.stickman.master.shadow.premium",
+      "id": "googleplay:volume.booster.sound.enhance.pro",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Stickman Master Premium",
-      "description": "Derrota a los monstruos oscuros en este juego de combate",
-      "developer": "Unimob",
-      "url": "https://play.google.com/store/apps/details?id=com.unimob.stickman.master.shadow.premium",
-      "image": "https://play-lh.googleusercontent.com/VYhiIzIVTAd_JxMntdBdIg0Gdncv0ZRJqPH03FbiyIJtRK1aTPX4UYaVonbV7II8WR1yX48RUpss7F0eV-yp4w",
-      "originalPrice": 1.99,
+      "title": "Amplificador de volumen - alto",
+      "description": "Amplificador de Volumen PRO amplifica el sonido del altavoz y tiene un volumen",
+      "developer": "Coocent",
+      "url": "https://play.google.com/store/apps/details?id=volume.booster.sound.enhance.pro",
+      "image": "https://play-lh.googleusercontent.com/I2BhokFQT90Zh5MzwLcA_CAwkAjFuwOUJ7HNfEbWh4rLcuEj62fwIbahqvX-X_i__wnJcqPUPz_fPhnG84v1yQ",
+      "originalPrice": 3.49,
       "currency": "EUR",
       "worthText": null,
-      "type": "mobilegame",
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 3670,
+      "verified": true
+    },
+    {
+      "id": "googleplay:audio.volumebooster.pro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Amplificador de volumen",
+      "description": "El amplificador de sonido definitivo, amplifica el sonido a niveles máximos.",
+      "developer": "KX Camera Team",
+      "url": "https://play.google.com/store/apps/details?id=audio.volumebooster.pro",
+      "image": "https://play-lh.googleusercontent.com/8_6WBgtNoVrQ1Mkcu88Y9zPAZnp1mKVv-lH_BokckotaybjlHAgGZ-Uxe0Knq2M0cMkB3mvp_FsvcvGMkWv5UQ",
+      "originalPrice": 3.59,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 1029,
+      "verified": true
+    },
+    {
+      "id": "googleplay:bass.equalizer.pro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Ecualizador: Bajo Amplificador",
+      "description": "Ecualizador con Bass Booster, escucha la calidad de sonido de tu música real",
+      "developer": "1 Bit",
+      "url": "https://play.google.com/store/apps/details?id=bass.equalizer.pro",
+      "image": "https://play-lh.googleusercontent.com/RRKli488q70XxARVR9TP2ZN_10xIUSAPWjHGSRQZuoJ57ZtN5lKawHx5VI4zzaGqxNRnXPTu2AfaRJ4bvbqu0A",
+      "originalPrice": 3.29,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
       "status": "active",
       "startDate": null,
       "endDate": null,
@@ -326,30 +349,7 @@
         "Android"
       ],
       "rating": 4.2,
-      "ratingCount": 33109,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.anogames.WordTowerPremiumPuzzle",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Word Tower - Premium Puzzle",
-      "description": "Un juego de palabras inteligente que desafía tu mente con más de 1000 niveles.",
-      "developer": "otto games",
-      "url": "https://play.google.com/store/apps/details?id=com.anogames.WordTowerPremiumPuzzle",
-      "image": "https://play-lh.googleusercontent.com/sjKyFQVUQc97JaENljIi--_U6R0kd5MB6BKkDztDvYf6g3w6Nnt5xajVDoHrJ2HgTjLC0_n7nXAXv8LtkmcQ",
-      "originalPrice": 3.29,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.1,
-      "ratingCount": 936,
+      "ratingCount": 913,
       "verified": true
     },
     {
@@ -372,7 +372,30 @@
         "Android"
       ],
       "rating": 4.4,
-      "ratingCount": 861,
+      "ratingCount": 862,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.watchfacestudio.awfpolar",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Polar Watch Face",
+      "description": "Fondo negro verdadero, esfera de reloj digital compatible con batería con colores degradados.",
+      "developer": "amoledwatchfaces™",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpolar",
+      "image": "https://play-lh.googleusercontent.com/rfXBBN328TohM4eX50Ss9f8209Hgfn3PXGdiPKVyn_sbYFRh5N3pm4WOiQgUsDRZGRe-55dO4FKJT6fUji3SVA",
+      "originalPrice": 1.79,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 474,
       "verified": true
     }
   ]

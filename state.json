@@ -79,9 +79,13 @@
     "googleplay:com.tapuniverse.videostabilizer|active",
     "googleplay:com.anogames.WordTowerPremiumPuzzle|active",
     "googleplay:se.virtualtrainer.kettlebell|active",
-    "gamerpower:3866|active"
+    "gamerpower:3866|active",
+    "googleplay:volume.booster.sound.enhance.pro|active",
+    "googleplay:audio.volumebooster.pro|active",
+    "googleplay:bass.equalizer.pro|active",
+    "googleplay:com.watchfacestudio.awfpolar|active"
   ],
-  "posts": 80,
+  "posts": 84,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -562,7 +566,31 @@
       "title": "Overclocked: A History of Violence",
       "store": "GOG",
       "status": "active"
+    },
+    {
+      "at": "2026-12-03T07:01:24.397Z",
+      "title": "Amplificador de volumen - alto",
+      "store": "Google Play",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-03T07:01:26.552Z",
+      "title": "Amplificador de volumen",
+      "store": "Google Play",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-03T07:01:28.741Z",
+      "title": "Ecualizador: Bajo Amplificador",
+      "store": "Google Play",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-03T07:01:30.850Z",
+      "title": "Polar Watch Face",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-03T06:01:09.209Z"
+  "lastRun": "2026-12-03T07:01:32.351Z"
 }

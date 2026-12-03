@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-02T23:01:09.715Z",
+  "updated": "2026-12-03T00:01:11.824Z",
   "items": [
-    {
-      "id": "gamerpower:2109",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Tim-Tim 2: The Almighty Gnome",
-      "description": "Score Tim-Tim 2: The Almighty Gnome for free on itch.io! Tim-Tim 2: The Almighty Gnome is a 2d adventure game with over 100 maps to explore.",
-      "url": "https://spoonweaver.itch.io/tim-tim-2-the-almighty-gnome",
-      "image": "https://www.gamerpower.com/offers/1b/63a7d58806279.jpg",
-      "originalPrice": 3.99,
-      "currency": "USD",
-      "worthText": "$3.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-07-02T09:13:34.000Z",
-      "endDate": "2026-12-02T23:59:01.000Z",
-      "platforms": [
-        "PC"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
-      "verified": true
-    },
     {
       "id": "epic:7e95faaa77054b80828dd7d64bbeb4ff:f0a333114190492c84a9decd2bb43875",
       "source": "epic",
@@ -40,28 +19,6 @@
       "platforms": [
         "PC"
       ]
-    },
-    {
-      "id": "gamerpower:3862",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Ba Bị",
-      "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
-      "url": "https://babi-electric.itch.io/ba-bi",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-      "originalPrice": 4.99,
-      "currency": "USD",
-      "worthText": "$4.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:20:04.000Z",
-      "endDate": "2026-12-04T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/n-a",
-      "verified": true
     },
     {
       "id": "gamerpower:3866",
@@ -393,7 +350,7 @@
         "Android"
       ],
       "rating": 4.1,
-      "ratingCount": 935,
+      "ratingCount": 936,
       "verified": true
     },
     {

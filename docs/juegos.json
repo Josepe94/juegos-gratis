@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:01:32.351Z",
+  "updated": "2026-12-03T08:01:10.760Z",
   "items": [
     {
       "id": "epic:7e95faaa77054b80828dd7d64bbeb4ff:f0a333114190492c84a9decd2bb43875",
@@ -19,28 +19,6 @@
       "platforms": [
         "PC"
       ]
-    },
-    {
-      "id": "gamerpower:3862",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Ba Bị",
-      "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
-      "url": "https://babi-electric.itch.io/ba-bi",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-      "originalPrice": 4.99,
-      "currency": "USD",
-      "worthText": "$4.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:20:04.000Z",
-      "endDate": "2026-12-04T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/n-a",
-      "verified": true
     },
     {
       "id": "gamerpower:3866",
@@ -63,6 +41,29 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3863",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Lonely in the Winter",
+      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
+      "url": "https://soyer.itch.io/lonely-in-the-winter",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:24:43.000Z",
+      "endDate": "2026-12-06T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
       "verified": true
     },
     {
@@ -284,15 +285,15 @@
       ]
     },
     {
-      "id": "googleplay:volume.booster.sound.enhance.pro",
+      "id": "googleplay:music.bassbooster.equalizer.pay",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Amplificador de volumen - alto",
-      "description": "Amplificador de Volumen PRO amplifica el sonido del altavoz y tiene un volumen",
+      "title": "Ecualizador & Bass Booster Pro",
+      "description": "Deje que su dispositivo Android con los efectos de sonido que desea",
       "developer": "Coocent",
-      "url": "https://play.google.com/store/apps/details?id=volume.booster.sound.enhance.pro",
-      "image": "https://play-lh.googleusercontent.com/I2BhokFQT90Zh5MzwLcA_CAwkAjFuwOUJ7HNfEbWh4rLcuEj62fwIbahqvX-X_i__wnJcqPUPz_fPhnG84v1yQ",
-      "originalPrice": 3.49,
+      "url": "https://play.google.com/store/apps/details?id=music.bassbooster.equalizer.pay",
+      "image": "https://play-lh.googleusercontent.com/oD8jh8vfXDT0SBcnh2J8kFxVloi1WYY_tTXNzEce1WF9J-3XIlCn8yI21DpBrN44rXoxUEW1SCAfxKyu9g3s",
+      "originalPrice": 2.59,
       "currency": "EUR",
       "worthText": null,
       "type": "app",
@@ -302,8 +303,31 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.4,
-      "ratingCount": 3670,
+      "rating": 4.5,
+      "ratingCount": 12546,
+      "verified": true
+    },
+    {
+      "id": "googleplay:dj.mixer.pro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "DJ Mixer PRO - DJ de Música",
+      "description": "Mezclador de Música DJ: ¡mezclar musica, haga música y grabe mezclas increíbles!",
+      "developer": "KUCO Apps",
+      "url": "https://play.google.com/store/apps/details?id=dj.mixer.pro",
+      "image": "https://play-lh.googleusercontent.com/Kx9c2Z8-5_j2sXcviyhkCTkPjXJpurPKoh2qv1Hvhc-xXWWnWkeINv5viMNGtstnrqOYF1UygiFBUqnYLMEgbQ",
+      "originalPrice": 11.99,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 1487,
       "verified": true
     },
     {
@@ -350,29 +374,6 @@
       ],
       "rating": 4.2,
       "ratingCount": 913,
-      "verified": true
-    },
-    {
-      "id": "googleplay:se.virtualtrainer.kettlebell",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Stark Kettlebell",
-      "description": "51 ejercicios de kettlebell en vídeo HD. Crea rutinas y síguelas.",
-      "developer": "Postra AB",
-      "url": "https://play.google.com/store/apps/details?id=se.virtualtrainer.kettlebell",
-      "image": "https://play-lh.googleusercontent.com/rbnEvR_lUavxXP0_j4R9UUzdNZZaqLLKaYLprHhVpfDxxnbHD-CcaBTt0i69jV36BuUKTszmPqcNUmOwDEQUpA",
-      "originalPrice": 4.99,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.4,
-      "ratingCount": 862,
       "verified": true
     },
     {

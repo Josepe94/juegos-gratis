@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:01:08.682Z",
+  "updated": "2026-12-03T02:01:15.597Z",
   "items": [
     {
       "id": "epic:7e95faaa77054b80828dd7d64bbeb4ff:f0a333114190492c84a9decd2bb43875",
@@ -327,29 +327,6 @@
       ],
       "rating": 4.2,
       "ratingCount": 33107,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.tapuniverse.videostabilizer",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Stabilize Video: Stable Video",
-      "description": "Convierta videos inestables en videos estables y estables, haga que su video sea más fluido",
-      "developer": "TAPUNIVERSE",
-      "url": "https://play.google.com/store/apps/details?id=com.tapuniverse.videostabilizer",
-      "image": "https://play-lh.googleusercontent.com/VPIgONy8H9JcTH0zJlkl6X8TqSvy3VNYZ-298mYbZ_lESDdLd-7Cb3e0cXc4oc7U3N5UlQFXlPg6mpQJC-RfBQ",
-      "originalPrice": 3.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.6,
-      "ratingCount": 1900,
       "verified": true
     },
     {

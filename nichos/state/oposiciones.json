@@ -102,9 +102,16 @@
   "borm:https://www.borm.es/services/anuncio/846667/pdf",
   "borm:https://www.borm.es/services/anuncio/846668/pdf",
   "borm:https://www.borm.es/services/anuncio/846670/pdf",
-  "boe:BOE-A-2026-25303"
+  "boe:BOE-A-2026-25303",
+  "borm:https://www.borm.es/services/anuncio/846671/pdf",
+  "borm:https://www.borm.es/services/anuncio/846672/pdf",
+  "borm:https://www.borm.es/services/anuncio/846674/pdf",
+  "borm:https://www.borm.es/services/anuncio/846675/pdf",
+  "borm:https://www.borm.es/services/anuncio/846686/pdf",
+  "borm:https://www.borm.es/services/anuncio/846690/pdf",
+  "borm:https://www.borm.es/services/anuncio/846695/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-02T23:01:06.503Z"
+ "lastRun": "2026-12-03T00:01:15.655Z"
 }

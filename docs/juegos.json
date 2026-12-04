@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:01:21.231Z",
+  "updated": "2026-12-04T03:01:23.001Z",
   "items": [
     {
       "id": "gamerpower:3862",
@@ -379,14 +379,14 @@
       "verified": true
     },
     {
-      "id": "googleplay:bass.equalizer.pro",
+      "id": "googleplay:equalizer.bass.volume.pro",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Ecualizador: Bajo Amplificador",
-      "description": "Ecualizador con Bass Booster, escucha la calidad de sonido de tu música real",
+      "title": "Ecualizador&Aumento de volumen",
+      "description": "Ecualizador gráfico de música con potenciador de bajo y altavoz,ajuste el sonido",
       "developer": "1 Bit",
-      "url": "https://play.google.com/store/apps/details?id=bass.equalizer.pro",
-      "image": "https://play-lh.googleusercontent.com/RRKli488q70XxARVR9TP2ZN_10xIUSAPWjHGSRQZuoJ57ZtN5lKawHx5VI4zzaGqxNRnXPTu2AfaRJ4bvbqu0A",
+      "url": "https://play.google.com/store/apps/details?id=equalizer.bass.volume.pro",
+      "image": "https://play-lh.googleusercontent.com/XTRpVy1ICQVpMrBRqRVd_hfwN5sFAblJ95K0kgNNK8R8cVUq-LnfHj82x35fvKGtZGbiGJm8ov5zsxDTz2GU-w",
       "originalPrice": 3.29,
       "currency": "EUR",
       "worthText": null,
@@ -397,8 +397,8 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.2,
-      "ratingCount": 913,
+      "rating": 4,
+      "ratingCount": 697,
       "verified": true
     },
     {
@@ -422,6 +422,29 @@
       ],
       "rating": 4.6,
       "ratingCount": 474,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.panotogomo.rigoletto",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Rigoletto - Squircle Icon Pack",
+      "description": "Rigoletto es un paquete de íconos squircle con un toque de anillo y colores planos.",
+      "developer": "GomoTheGom",
+      "url": "https://play.google.com/store/apps/details?id=com.panotogomo.rigoletto",
+      "image": "https://play-lh.googleusercontent.com/80MQOYDYKtSniJHk0a1WWyxczvBOKsxMpaVvv9VSYfjsAGszVSTFwebN309piLibdiFqJGPOmVRBLXPPmPd3",
+      "originalPrice": 1.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.2,
+      "ratingCount": 252,
       "verified": true
     }
   ]

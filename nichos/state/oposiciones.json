@@ -112,9 +112,13 @@
   "borm:https://www.borm.es/services/anuncio/846695/pdf",
   "boe:BOE-A-2026-25416",
   "boe:BOE-A-2026-25419",
-  "boe:BOE-A-2026-25420"
+  "boe:BOE-A-2026-25420",
+  "borm:https://www.borm.es/services/anuncio/846699/pdf",
+  "borm:https://www.borm.es/services/anuncio/846700/pdf",
+  "borm:https://www.borm.es/services/anuncio/846701/pdf",
+  "borm:https://www.borm.es/services/anuncio/846722/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-03T23:01:06.725Z"
+ "lastRun": "2026-12-04T00:01:11.164Z"
 }

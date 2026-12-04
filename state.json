@@ -91,9 +91,10 @@
     "googleplay:equalizer.bass.volume.pro|active",
     "googleplay:com.panotogomo.rigoletto|active",
     "googleplay:audio.sound.effect.bass.virtrualizer.equalizer.pay|active",
-    "googleplay:kx.music.equalizer.player.pro|active"
+    "googleplay:kx.music.equalizer.player.pro|active",
+    "googleplay:cdev.knots|active"
   ],
-  "posts": 92,
+  "posts": 93,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -646,7 +647,13 @@
       "title": "Reproductor de música KX Pro",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-04T07:01:13.207Z",
+      "title": "Knots Live Wallpaper",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-04T06:01:10.096Z"
+  "lastRun": "2026-12-04T07:01:14.707Z"
 }

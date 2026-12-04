@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:01:10.096Z",
+  "updated": "2026-12-04T07:01:14.707Z",
   "items": [
     {
       "id": "gamerpower:3862",
@@ -87,28 +87,6 @@
       "platforms": [
         "PC"
       ]
-    },
-    {
-      "id": "gamerpower:3861",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Rulebound",
-      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-      "url": "https://garagemonke.itch.io/rulebound",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-      "originalPrice": 6.99,
-      "currency": "USD",
-      "worthText": "$6.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:10:28.000Z",
-      "endDate": "2026-12-31T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "verified": true
     },
     {
       "id": "gamerpower:1294",
@@ -310,15 +288,15 @@
       "verified": true
     },
     {
-      "id": "googleplay:kx.music.equalizer.player.pro",
+      "id": "googleplay:cdev.knots",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Reproductor de música KX Pro",
-      "description": "Un reproductor de música pura con el efecto de sonido lo que quieres",
-      "developer": "Coocent",
-      "url": "https://play.google.com/store/apps/details?id=kx.music.equalizer.player.pro",
-      "image": "https://play-lh.googleusercontent.com/I5b79trs3jVv4UBY24vA7M_7WcjwjnCcYLDiv3JfHBVz0tbQ28i_tI57IdBoEos7BGif05EJPMDB96Ni_cbUPEw",
-      "originalPrice": 3.09,
+      "title": "Knots Live Wallpaper",
+      "description": "Póngase en movimiento nudos en su pantalla.",
+      "developer": "DotCode Apps",
+      "url": "https://play.google.com/store/apps/details?id=cdev.knots",
+      "image": "https://play-lh.googleusercontent.com/qPJxCiRBqr39UkiJBX1jfu-5a7tN0TAWlJr0tVoJEI8SvuRZ3Yc3lNbdSM_hWEko5wJ60Xv74s9FmflegXYC",
+      "originalPrice": 4.49,
       "currency": "EUR",
       "worthText": null,
       "type": "app",
@@ -328,8 +306,8 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.6,
-      "ratingCount": 2463,
+      "rating": 4.4,
+      "ratingCount": 397,
       "verified": true
     },
     {

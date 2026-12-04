@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:01:10.497Z",
+  "updated": "2026-12-04T05:01:16.596Z",
   "items": [
     {
       "id": "gamerpower:3862",
@@ -310,15 +310,15 @@
       "verified": true
     },
     {
-      "id": "googleplay:music.bassbooster.equalizer.pay",
+      "id": "googleplay:audio.sound.effect.bass.virtrualizer.equalizer.pay",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Ecualizador & Bass Booster Pro",
-      "description": "Deje que su dispositivo Android con los efectos de sonido que desea",
+      "title": "Potenciador de bajo PRO",
+      "description": "Ajuste su propio efecto de sonido que desee wich",
       "developer": "Coocent",
-      "url": "https://play.google.com/store/apps/details?id=music.bassbooster.equalizer.pay",
-      "image": "https://play-lh.googleusercontent.com/oD8jh8vfXDT0SBcnh2J8kFxVloi1WYY_tTXNzEce1WF9J-3XIlCn8yI21DpBrN44rXoxUEW1SCAfxKyu9g3s",
-      "originalPrice": 2.59,
+      "url": "https://play.google.com/store/apps/details?id=audio.sound.effect.bass.virtrualizer.equalizer.pay",
+      "image": "https://play-lh.googleusercontent.com/2h0XwZtQlx-ghA-1DaU-iy0FBdjiUKIks3h_AbLB0o2YGSe_Qi4qkQTOAHhJNVIXD6LKL3MxFd82vi2aOucA3w",
+      "originalPrice": 3.59,
       "currency": "EUR",
       "worthText": null,
       "type": "app",
@@ -328,8 +328,8 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.5,
-      "ratingCount": 12546,
+      "rating": 4.7,
+      "ratingCount": 4628,
       "verified": true
     },
     {
@@ -356,29 +356,6 @@
       "verified": true
     },
     {
-      "id": "googleplay:audio.volumebooster.pro",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Amplificador de volumen",
-      "description": "El amplificador de sonido definitivo, amplifica el sonido a niveles máximos.",
-      "developer": "KX Camera Team",
-      "url": "https://play.google.com/store/apps/details?id=audio.volumebooster.pro",
-      "image": "https://play-lh.googleusercontent.com/8_6WBgtNoVrQ1Mkcu88Y9zPAZnp1mKVv-lH_BokckotaybjlHAgGZ-Uxe0Knq2M0cMkB3mvp_FsvcvGMkWv5UQ",
-      "originalPrice": 3.59,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.6,
-      "ratingCount": 1028,
-      "verified": true
-    },
-    {
       "id": "googleplay:equalizer.bass.volume.pro",
       "source": "googleplay",
       "store": "Google Play",
@@ -399,29 +376,6 @@
       ],
       "rating": 4,
       "ratingCount": 697,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.watchfacestudio.awfpolar",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Polar Watch Face",
-      "description": "Fondo negro verdadero, esfera de reloj digital compatible con batería con colores degradados.",
-      "developer": "amoledwatchfaces™",
-      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpolar",
-      "image": "https://play-lh.googleusercontent.com/rfXBBN328TohM4eX50Ss9f8209Hgfn3PXGdiPKVyn_sbYFRh5N3pm4WOiQgUsDRZGRe-55dO4FKJT6fUji3SVA",
-      "originalPrice": 1.79,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.6,
-      "ratingCount": 474,
       "verified": true
     },
     {

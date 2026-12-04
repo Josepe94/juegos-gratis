@@ -89,9 +89,10 @@
     "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297|active",
     "gamerpower:1294|active",
     "googleplay:equalizer.bass.volume.pro|active",
-    "googleplay:com.panotogomo.rigoletto|active"
+    "googleplay:com.panotogomo.rigoletto|active",
+    "googleplay:audio.sound.effect.bass.virtrualizer.equalizer.pay|active"
   ],
-  "posts": 90,
+  "posts": 91,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -632,7 +633,13 @@
       "title": "Rigoletto - Squircle Icon Pack",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-04T05:01:15.095Z",
+      "title": "Potenciador de bajo PRO",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-04T04:01:10.497Z"
+  "lastRun": "2026-12-04T05:01:16.596Z"
 }

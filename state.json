@@ -90,9 +90,10 @@
     "gamerpower:1294|active",
     "googleplay:equalizer.bass.volume.pro|active",
     "googleplay:com.panotogomo.rigoletto|active",
-    "googleplay:audio.sound.effect.bass.virtrualizer.equalizer.pay|active"
+    "googleplay:audio.sound.effect.bass.virtrualizer.equalizer.pay|active",
+    "googleplay:kx.music.equalizer.player.pro|active"
   ],
-  "posts": 91,
+  "posts": 92,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -639,7 +640,13 @@
       "title": "Potenciador de bajo PRO",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-04T06:01:08.595Z",
+      "title": "Reproductor de música KX Pro",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-04T05:01:16.596Z"
+  "lastRun": "2026-12-04T06:01:10.096Z"
 }

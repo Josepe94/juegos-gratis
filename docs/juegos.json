@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:01:16.596Z",
+  "updated": "2026-12-04T06:01:10.096Z",
   "items": [
     {
       "id": "gamerpower:3862",
@@ -310,38 +310,15 @@
       "verified": true
     },
     {
-      "id": "googleplay:audio.sound.effect.bass.virtrualizer.equalizer.pay",
+      "id": "googleplay:kx.music.equalizer.player.pro",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Potenciador de bajo PRO",
-      "description": "Ajuste su propio efecto de sonido que desee wich",
+      "title": "Reproductor de música KX Pro",
+      "description": "Un reproductor de música pura con el efecto de sonido lo que quieres",
       "developer": "Coocent",
-      "url": "https://play.google.com/store/apps/details?id=audio.sound.effect.bass.virtrualizer.equalizer.pay",
-      "image": "https://play-lh.googleusercontent.com/2h0XwZtQlx-ghA-1DaU-iy0FBdjiUKIks3h_AbLB0o2YGSe_Qi4qkQTOAHhJNVIXD6LKL3MxFd82vi2aOucA3w",
-      "originalPrice": 3.59,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.7,
-      "ratingCount": 4628,
-      "verified": true
-    },
-    {
-      "id": "googleplay:dj.mixer.pro",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "DJ Mixer PRO - DJ de Música",
-      "description": "Mezclador de Música DJ: ¡mezclar musica, haga música y grabe mezclas increíbles!",
-      "developer": "KUCO Apps",
-      "url": "https://play.google.com/store/apps/details?id=dj.mixer.pro",
-      "image": "https://play-lh.googleusercontent.com/Kx9c2Z8-5_j2sXcviyhkCTkPjXJpurPKoh2qv1Hvhc-xXWWnWkeINv5viMNGtstnrqOYF1UygiFBUqnYLMEgbQ",
-      "originalPrice": 11.99,
+      "url": "https://play.google.com/store/apps/details?id=kx.music.equalizer.player.pro",
+      "image": "https://play-lh.googleusercontent.com/I5b79trs3jVv4UBY24vA7M_7WcjwjnCcYLDiv3JfHBVz0tbQ28i_tI57IdBoEos7BGif05EJPMDB96Ni_cbUPEw",
+      "originalPrice": 3.09,
       "currency": "EUR",
       "worthText": null,
       "type": "app",
@@ -352,30 +329,7 @@
         "Android"
       ],
       "rating": 4.6,
-      "ratingCount": 1487,
-      "verified": true
-    },
-    {
-      "id": "googleplay:equalizer.bass.volume.pro",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Ecualizador&Aumento de volumen",
-      "description": "Ecualizador gráfico de música con potenciador de bajo y altavoz,ajuste el sonido",
-      "developer": "1 Bit",
-      "url": "https://play.google.com/store/apps/details?id=equalizer.bass.volume.pro",
-      "image": "https://play-lh.googleusercontent.com/XTRpVy1ICQVpMrBRqRVd_hfwN5sFAblJ95K0kgNNK8R8cVUq-LnfHj82x35fvKGtZGbiGJm8ov5zsxDTz2GU-w",
-      "originalPrice": 3.29,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4,
-      "ratingCount": 697,
+      "ratingCount": 2463,
       "verified": true
     },
     {

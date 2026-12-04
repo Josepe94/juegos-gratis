@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:44:22.728Z",
+  "updated": "2026-12-04T08:48:26.888Z",
   "items": [
     {
       "id": "gamerpower:3862",
@@ -87,6 +87,28 @@
       "platforms": [
         "PC"
       ]
+    },
+    {
+      "id": "gamerpower:3861",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Rulebound",
+      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "url": "https://garagemonke.itch.io/rulebound",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "originalPrice": 6.99,
+      "currency": "USD",
+      "worthText": "$6.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:10:28.000Z",
+      "endDate": "2026-12-31T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
     },
     {
       "id": "gamerpower:1294",

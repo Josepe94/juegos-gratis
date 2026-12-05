@@ -118,9 +118,10 @@
   "borm:https://www.borm.es/services/anuncio/846701/pdf",
   "borm:https://www.borm.es/services/anuncio/846722/pdf",
   "boe:BOE-A-2026-25504",
-  "boe:BOE-A-2026-25519"
+  "boe:BOE-A-2026-25519",
+  "borm:https://www.borm.es/services/anuncio/846748/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-04T23:01:18.219Z"
+ "lastRun": "2026-12-05T00:01:22.986Z"
 }

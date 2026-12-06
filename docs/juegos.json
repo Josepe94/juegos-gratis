@@ -1,29 +1,6 @@
 {
-  "updated": "2026-12-05T23:01:06.046Z",
+  "updated": "2026-12-06T00:01:13.944Z",
   "items": [
-    {
-      "id": "gamerpower:3866",
-      "source": "gamerpower",
-      "store": "GOG",
-      "title": "Overclocked: A History of Violence",
-      "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
-      "url": "https://www.gog.com/en/game/overclocked_a_history_of_violence",
-      "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
-      "originalPrice": 14.99,
-      "currency": "USD",
-      "worthText": "$14.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-02T09:06:34.000Z",
-      "endDate": "2026-12-05T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "GOG",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
-      "verified": true
-    },
     {
       "id": "gamerpower:3863",
       "source": "gamerpower",

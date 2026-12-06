@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-06T04:01:08.144Z",
+  "updated": "2026-12-06T05:01:08.635Z",
   "items": [
+    {
+      "id": "gamerpower:3863",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Lonely in the Winter",
+      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
+      "url": "https://soyer.itch.io/lonely-in-the-winter",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:24:43.000Z",
+      "endDate": "2026-12-06T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
+      "verified": true
+    },
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
       "source": "epic",
@@ -285,6 +308,29 @@
       ],
       "rating": 4.5,
       "ratingCount": 1310,
+      "verified": true
+    },
+    {
+      "id": "googleplay:garage.ringtone.maker.audio.mp3.converter.pro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Garage Ringtones Pro",
+      "description": "Crea y mezcla tonos de llamada usando sonidos, videos y TikToks. ¡Haz tonos de llamada personalizados!",
+      "developer": "Appflow Software",
+      "url": "https://play.google.com/store/apps/details?id=garage.ringtone.maker.audio.mp3.converter.pro",
+      "image": "https://play-lh.googleusercontent.com/m7pnaSG60UPZ7HcKsqgfECB41_VZRD3RK17eeCfURJOO_ZPyi1VCzIROGMcjufIkfb_uQ-H0DD3C2Ic3WNTR9w",
+      "originalPrice": 2.89,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 774,
       "verified": true
     },
     {

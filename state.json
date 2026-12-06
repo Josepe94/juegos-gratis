@@ -94,9 +94,10 @@
     "googleplay:kx.music.equalizer.player.pro|active",
     "googleplay:cdev.knots|active",
     "googleplay:mindware.mindgamespro|active",
-    "googleplay:com.livezen.retroshooting.vip|active"
+    "googleplay:com.livezen.retroshooting.vip|active",
+    "googleplay:garage.ringtone.maker.audio.mp3.converter.pro|active"
   ],
-  "posts": 95,
+  "posts": 96,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -667,7 +668,13 @@
       "title": "Sky Wings VIP : Pixel Fighters",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-06T05:01:07.134Z",
+      "title": "Garage Ringtones Pro",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-06T04:01:08.144Z"
+  "lastRun": "2026-12-06T05:01:08.635Z"
 }

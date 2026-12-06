@@ -92,9 +92,11 @@
     "googleplay:com.panotogomo.rigoletto|active",
     "googleplay:audio.sound.effect.bass.virtrualizer.equalizer.pay|active",
     "googleplay:kx.music.equalizer.player.pro|active",
-    "googleplay:cdev.knots|active"
+    "googleplay:cdev.knots|active",
+    "googleplay:mindware.mindgamespro|active",
+    "googleplay:com.livezen.retroshooting.vip|active"
   ],
-  "posts": 93,
+  "posts": 95,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -653,7 +655,19 @@
       "title": "Knots Live Wallpaper",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-06T01:38:41.369Z",
+      "title": "Juegos Mentales Pro",
+      "store": "Google Play",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-06T01:38:43.688Z",
+      "title": "Sky Wings VIP : Pixel Fighters",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-06T01:01:09.445Z"
+  "lastRun": "2026-12-06T01:38:45.189Z"
 }

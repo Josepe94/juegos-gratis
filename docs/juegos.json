@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:01:10.970Z",
+  "updated": "2026-12-07T01:51:20.809Z",
   "items": [
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
@@ -261,7 +261,7 @@
         "Android"
       ],
       "rating": 4.8,
-      "ratingCount": 29799,
+      "ratingCount": 29800,
       "verified": true
     },
     {
@@ -308,29 +308,6 @@
       ],
       "rating": 4.6,
       "ratingCount": 774,
-      "verified": true
-    },
-    {
-      "id": "googleplay:cdev.knots",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Knots Live Wallpaper",
-      "description": "Póngase en movimiento nudos en su pantalla.",
-      "developer": "DotCode Apps",
-      "url": "https://play.google.com/store/apps/details?id=cdev.knots",
-      "image": "https://play-lh.googleusercontent.com/qPJxCiRBqr39UkiJBX1jfu-5a7tN0TAWlJr0tVoJEI8SvuRZ3Yc3lNbdSM_hWEko5wJ60Xv74s9FmflegXYC",
-      "originalPrice": 4.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.4,
-      "ratingCount": 404,
       "verified": true
     }
   ]

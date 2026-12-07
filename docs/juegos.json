@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:26:46.172Z",
+  "updated": "2026-12-07T12:01:11.384Z",
   "items": [
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
@@ -19,6 +19,28 @@
       "platforms": [
         "PC"
       ]
+    },
+    {
+      "id": "gamerpower:3861",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Rulebound",
+      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "url": "https://garagemonke.itch.io/rulebound",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "originalPrice": 6.99,
+      "currency": "USD",
+      "worthText": "$6.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:10:28.000Z",
+      "endDate": "2026-12-31T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
     },
     {
       "id": "gamerpower:1294",
@@ -262,7 +284,7 @@
         "Android"
       ],
       "rating": 4.5,
-      "ratingCount": 1311,
+      "ratingCount": 1312,
       "verified": true
     },
     {

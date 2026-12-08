@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:01:05.146Z",
+  "updated": "2026-12-08T15:01:10.644Z",
   "items": [
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
@@ -40,28 +40,6 @@
         "Itch.io"
       ],
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:1294",
-      "source": "gamerpower",
-      "store": "IndieGala",
-      "title": "Die Young",
-      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
-      "url": "https://freebies.indiegala.com/die-young",
-      "image": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
-      "originalPrice": 19.99,
-      "currency": "USD",
-      "worthText": "$19.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-03T13:09:24.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/die-young",
       "verified": true
     },
     {
@@ -219,6 +197,29 @@
       "verified": true
     },
     {
+      "id": "gamerpower:2204",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Dual Chroma: Academy Carols",
+      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
+      "url": "https://galengames.itch.io/academy-carols",
+      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+      "originalPrice": 2,
+      "currency": "USD",
+      "worthText": "$2.00",
+      "type": "game",
+      "status": "active",
+      "startDate": "2023-01-17T20:26:51.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
       "id": "googleplay:com.pgstudio.survivalpro",
       "source": "googleplay",
       "store": "Google Play",
@@ -238,7 +239,7 @@
         "Android"
       ],
       "rating": 4.3,
-      "ratingCount": 102302,
+      "ratingCount": 102303,
       "verified": true
     },
     {
@@ -284,7 +285,7 @@
         "Android"
       ],
       "rating": 4.8,
-      "ratingCount": 29824,
+      "ratingCount": 29825,
       "verified": true
     },
     {
@@ -307,7 +308,7 @@
         "Android"
       ],
       "rating": 4.5,
-      "ratingCount": 1314,
+      "ratingCount": 1315,
       "verified": true
     },
     {

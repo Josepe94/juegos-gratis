@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:01:21.247Z",
+  "updated": "2026-12-08T01:52:30.832Z",
   "items": [
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
@@ -239,6 +239,52 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.pgstudio.survivalpro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Vive o muere Supervivencia Pro",
+      "description": "¡Arriésgate enfrentándote a zombis letales! ¡Sobrevive a toda costa!",
+      "developer": "Not Found Games",
+      "url": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro",
+      "image": "https://play-lh.googleusercontent.com/TxchFp11CtG4nf_qdex20PBg_oTiSSiQ_6s_tLqfVc1YZiXpCWLOJXxjQjcNiTUAwliO6F9TJlzsWSRJR4kW",
+      "originalPrice": 1.19,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.3,
+      "ratingCount": 102303,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.magmon.cartooncraft",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Cartoon Craft",
+      "description": "Estrategia en tiempo real (RTS): recoge oro, crea ejércitos y vence a zombis",
+      "developer": "Studio NAP",
+      "url": "https://play.google.com/store/apps/details?id=com.magmon.cartooncraft",
+      "image": "https://play-lh.googleusercontent.com/XsY0U7hzgC7h516Yi_R9tOCZEnkqf2a8tSWygxlraJ-MdY17ZcdWilXjsQ7uOqfXjFbYsQOfPud-Rn18IwWJ",
+      "originalPrice": 4.89,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 77869,
       "verified": true
     },
     {

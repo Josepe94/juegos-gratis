@@ -95,9 +95,11 @@
     "googleplay:cdev.knots|active",
     "googleplay:mindware.mindgamespro|active",
     "googleplay:com.livezen.retroshooting.vip|active",
-    "googleplay:garage.ringtone.maker.audio.mp3.converter.pro|active"
+    "googleplay:garage.ringtone.maker.audio.mp3.converter.pro|active",
+    "googleplay:com.pgstudio.survivalpro|active",
+    "googleplay:com.magmon.cartooncraft|active"
   ],
-  "posts": 96,
+  "posts": 98,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -674,7 +676,19 @@
       "title": "Garage Ringtones Pro",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-08T01:52:27.081Z",
+      "title": "Vive o muere Supervivencia Pro",
+      "store": "Google Play",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-08T01:52:29.331Z",
+      "title": "Cartoon Craft",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-08T01:01:21.247Z"
+  "lastRun": "2026-12-08T01:52:30.832Z"
 }

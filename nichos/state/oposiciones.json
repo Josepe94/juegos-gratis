@@ -120,9 +120,13 @@
   "boe:BOE-A-2026-25504",
   "boe:BOE-A-2026-25519",
   "borm:https://www.borm.es/services/anuncio/846748/pdf",
-  "boe:BOE-A-2026-25668"
+  "boe:BOE-A-2026-25668",
+  "borm:https://www.borm.es/services/anuncio/846753/pdf",
+  "borm:https://www.borm.es/services/anuncio/846762/pdf",
+  "borm:https://www.borm.es/services/anuncio/846767/pdf",
+  "borm:https://www.borm.es/services/anuncio/846768/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-08T23:01:06.136Z"
+ "lastRun": "2026-12-09T00:01:11.858Z"
 }

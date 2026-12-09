@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:01:13.323Z",
+  "updated": "2026-12-09T22:01:09.854Z",
   "items": [
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
@@ -239,7 +239,7 @@
         "Android"
       ],
       "rating": 4.3,
-      "ratingCount": 102307,
+      "ratingCount": 102306,
       "verified": true
     },
     {
@@ -262,7 +262,7 @@
         "Android"
       ],
       "rating": 4.4,
-      "ratingCount": 77876,
+      "ratingCount": 77875,
       "verified": true
     }
   ]

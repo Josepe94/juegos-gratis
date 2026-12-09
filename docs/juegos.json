@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:01:08.735Z",
+  "updated": "2026-12-09T16:01:10.416Z",
   "items": [
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
@@ -40,6 +40,160 @@
         "Itch.io"
       ],
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3334",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Mysterious House",
+      "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+      "url": "https://freebies.indiegala.com/mysterious-house",
+      "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+      "originalPrice": 0.99,
+      "currency": "USD",
+      "worthText": "$0.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T08:53:52.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3346",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "My Darkest Witch",
+      "description": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+      "url": "https://freebies.indiegala.com/my-darkest-witch",
+      "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+      "originalPrice": 4.99,
+      "currency": "USD",
+      "worthText": "$4.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-30T13:33:46.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3340",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "ANCIENT EVIL",
+      "description": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
+      "url": "https://freebies.indiegala.com/ancient-evil",
+      "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+      "originalPrice": 4.99,
+      "currency": "USD",
+      "worthText": "$4.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-26T11:04:23.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3331",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Last Room",
+      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+      "url": "https://freebies.indiegala.com/last-room",
+      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-19T11:58:10.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3328",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Best Plumber",
+      "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+      "url": "https://freebies.indiegala.com/best-plumber",
+      "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-09-25T13:41:01.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/best-plumber-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3324",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Battle Ram",
+      "description": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
+      "url": "https://freebies.indiegala.com/battle-ram?tap_s=1069275-d1b8f4",
+      "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-09-02T09:51:31.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/battle-ram-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3316",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Leaper",
+      "description": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
+      "url": "https://freebies.indiegala.com/leaper",
+      "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
+      "originalPrice": 4.99,
+      "currency": "USD",
+      "worthText": "$4.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-08-26T07:55:48.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/leaper-pc-giveaway",
       "verified": true
     },
     {

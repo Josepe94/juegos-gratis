@@ -97,9 +97,10 @@
     "googleplay:com.livezen.retroshooting.vip|active",
     "googleplay:garage.ringtone.maker.audio.mp3.converter.pro|active",
     "googleplay:com.pgstudio.survivalpro|active",
-    "googleplay:com.magmon.cartooncraft|active"
+    "googleplay:com.magmon.cartooncraft|active",
+    "googleplay:com.Gcenter.Defenselegend4.HD.TowerDefense.TD|active"
   ],
-  "posts": 98,
+  "posts": 99,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -688,7 +689,13 @@
       "title": "Cartoon Craft",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-10T01:01:07.430Z",
+      "title": "Defense legend 4 HD: Sci-fi TD",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-10T00:01:13.214Z"
+  "lastRun": "2026-12-10T01:01:08.930Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:01:13.214Z",
+  "updated": "2026-12-10T01:01:08.930Z",
   "items": [
     {
       "id": "epic:ca2e8ee2cacc4b69abd275a50422b010:72bd05148adb4e2cacb8b2efaa4c0297",
@@ -19,6 +19,28 @@
       "platforms": [
         "PC"
       ]
+    },
+    {
+      "id": "gamerpower:3861",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Rulebound",
+      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "url": "https://garagemonke.itch.io/rulebound",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "originalPrice": 6.99,
+      "currency": "USD",
+      "worthText": "$6.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:10:28.000Z",
+      "endDate": "2026-12-31T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
     },
     {
       "id": "gamerpower:3334",
@@ -240,7 +262,30 @@
         "Android"
       ],
       "rating": 4.4,
-      "ratingCount": 77875,
+      "ratingCount": 77876,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.Gcenter.Defenselegend4.HD.TowerDefense.TD",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Defense legend 4 HD: Sci-fi TD",
+      "description": "Protege al mundo contra la invasión de la Fuerza Oscura.",
+      "developer": "JoyUp",
+      "url": "https://play.google.com/store/apps/details?id=com.Gcenter.Defenselegend4.HD.TowerDefense.TD",
+      "image": "https://play-lh.googleusercontent.com/EWDFdG5-yTVonNViBkt5SIjXg1v-LwRGhtN9CUZSi23p39SL9Fee_tM6FhxTH8tKftHdjWbop4ZdQYLH22AV2g",
+      "originalPrice": 2.09,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.2,
+      "ratingCount": 1985,
       "verified": true
     }
   ]

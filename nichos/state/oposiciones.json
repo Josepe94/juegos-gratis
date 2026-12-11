@@ -128,9 +128,15 @@
   "borm:https://www.borm.es/services/anuncio/846775/pdf",
   "borm:https://www.borm.es/services/anuncio/846776/pdf",
   "borm:https://www.borm.es/services/anuncio/846777/pdf",
-  "borm:https://www.borm.es/services/anuncio/846779/pdf"
+  "borm:https://www.borm.es/services/anuncio/846779/pdf",
+  "borm:https://www.borm.es/services/anuncio/846815/pdf",
+  "borm:https://www.borm.es/services/anuncio/846816/pdf",
+  "borm:https://www.borm.es/services/anuncio/846817/pdf",
+  "borm:https://www.borm.es/services/anuncio/846822/pdf",
+  "borm:https://www.borm.es/services/anuncio/846832/pdf",
+  "borm:https://www.borm.es/services/anuncio/846836/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-10T23:25:02.447Z"
+ "lastRun": "2026-12-11T00:01:29.229Z"
 }

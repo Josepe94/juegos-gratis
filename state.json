@@ -99,9 +99,10 @@
     "googleplay:com.pgstudio.survivalpro|active",
     "googleplay:com.magmon.cartooncraft|active",
     "googleplay:com.Gcenter.Defenselegend4.HD.TowerDefense.TD|active",
-    "googleplay:me.nextdoors.fastarvip|active"
+    "googleplay:me.nextdoors.fastarvip|active",
+    "gamerpower:1482|active"
   ],
-  "posts": 100,
+  "posts": 101,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -702,7 +703,13 @@
       "title": "FASTAR VIP - Rhythm Game",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-11T17:01:09.744Z",
+      "title": "Will Glow the Wisp (itchio)",
+      "store": "itch.io",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-11T16:01:15.614Z"
+  "lastRun": "2026-12-11T17:01:11.244Z"
 }

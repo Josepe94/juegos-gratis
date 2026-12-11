@@ -98,9 +98,10 @@
     "googleplay:garage.ringtone.maker.audio.mp3.converter.pro|active",
     "googleplay:com.pgstudio.survivalpro|active",
     "googleplay:com.magmon.cartooncraft|active",
-    "googleplay:com.Gcenter.Defenselegend4.HD.TowerDefense.TD|active"
+    "googleplay:com.Gcenter.Defenselegend4.HD.TowerDefense.TD|active",
+    "googleplay:me.nextdoors.fastarvip|active"
   ],
-  "posts": 99,
+  "posts": 100,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -695,7 +696,13 @@
       "title": "Defense legend 4 HD: Sci-fi TD",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-11T04:01:13.467Z",
+      "title": "FASTAR VIP - Rhythm Game",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-11T03:01:19.613Z"
+  "lastRun": "2026-12-11T04:01:14.968Z"
 }

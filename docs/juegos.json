@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-11T03:01:19.613Z",
+  "updated": "2026-12-11T04:01:14.968Z",
   "items": [
+    {
+      "id": "gamerpower:3861",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Rulebound",
+      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "url": "https://garagemonke.itch.io/rulebound",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "originalPrice": 6.99,
+      "currency": "USD",
+      "worthText": "$6.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:10:28.000Z",
+      "endDate": "2026-12-31T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
+    },
     {
       "id": "gamerpower:3334",
       "source": "gamerpower",
@@ -176,6 +198,29 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "googleplay:me.nextdoors.fastarvip",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "FASTAR VIP - Rhythm Game",
+      "description": "¡Música encantadora acompañada de efectos visuales relajantes!",
+      "developer": "NextDoors",
+      "url": "https://play.google.com/store/apps/details?id=me.nextdoors.fastarvip",
+      "image": "https://play-lh.googleusercontent.com/64LpKH0L8m8AMVnQlCNLDoBRqTCrV8MIFoaDR185-P2Q0O9BBOM524L7ZMfOyP0CeBpk9lpN1kMLVWO3DPGIppA",
+      "originalPrice": 1.09,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.1,
+      "ratingCount": 5185,
       "verified": true
     }
   ]

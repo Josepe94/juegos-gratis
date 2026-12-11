@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:01:13.067Z",
+  "updated": "2026-12-11T02:01:07.210Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -198,29 +198,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.Gcenter.Defenselegend4.HD.TowerDefense.TD",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Defense legend 4 HD: Sci-fi TD",
-      "description": "Protege al mundo contra la invasión de la Fuerza Oscura.",
-      "developer": "JoyUp",
-      "url": "https://play.google.com/store/apps/details?id=com.Gcenter.Defenselegend4.HD.TowerDefense.TD",
-      "image": "https://play-lh.googleusercontent.com/EWDFdG5-yTVonNViBkt5SIjXg1v-LwRGhtN9CUZSi23p39SL9Fee_tM6FhxTH8tKftHdjWbop4ZdQYLH22AV2g",
-      "originalPrice": 2.09,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.2,
-      "ratingCount": 1984,
       "verified": true
     }
   ]

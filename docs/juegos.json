@@ -1,51 +1,6 @@
 {
-  "updated": "2026-12-12T17:01:13.598Z",
+  "updated": "2026-12-12T18:01:10.618Z",
   "items": [
-    {
-      "id": "gamerpower:3861",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Rulebound",
-      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-      "url": "https://garagemonke.itch.io/rulebound",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-      "originalPrice": 6.99,
-      "currency": "USD",
-      "worthText": "$6.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:10:28.000Z",
-      "endDate": "2026-12-31T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:1482",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Will Glow the Wisp (itchio)",
-      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
-      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
-      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-11T10:38:44.000Z",
-      "endDate": "2027-01-05T23:59:59.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
-      "verified": true
-    },
     {
       "id": "gamerpower:3334",
       "source": "gamerpower",

@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-12T18:01:10.618Z",
+  "updated": "2026-12-12T19:01:09.354Z",
   "items": [
+    {
+      "id": "gamerpower:1482",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Will Glow the Wisp (itchio)",
+      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-11T10:38:44.000Z",
+      "endDate": "2027-01-05T23:59:59.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
+      "verified": true
+    },
     {
       "id": "gamerpower:3334",
       "source": "gamerpower",
@@ -153,29 +176,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/leaper-pc-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:2204",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Dual Chroma: Academy Carols",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-      "url": "https://galengames.itch.io/academy-carols",
-      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "originalPrice": 2,
-      "currency": "USD",
-      "worthText": "$2.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2023-01-17T20:26:51.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "verified": true
     },
     {

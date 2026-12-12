@@ -135,9 +135,10 @@
   "borm:https://www.borm.es/services/anuncio/846822/pdf",
   "borm:https://www.borm.es/services/anuncio/846832/pdf",
   "borm:https://www.borm.es/services/anuncio/846836/pdf",
-  "boe:BOE-A-2026-26057"
+  "boe:BOE-A-2026-26057",
+  "borm:https://www.borm.es/services/anuncio/846857/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-11T23:01:18.315Z"
+ "lastRun": "2026-12-12T00:01:17.871Z"
 }

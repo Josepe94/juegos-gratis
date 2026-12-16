@@ -105,9 +105,10 @@
     "googleplay:com.smartgames.word.puzzle.block.crush.wonders|active",
     "googleplay:com.gcenter.kingofdefense.merge.tower.td|active",
     "googleplay:com.swiperylab.resizephotos|active",
-    "gamerpower:3829|active"
+    "gamerpower:3829|active",
+    "googleplay:com.playtake.puzzle.match3|active"
   ],
-  "posts": 106,
+  "posts": 107,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -744,7 +745,13 @@
       "title": "MOLOKAUST",
       "store": "itch.io",
       "status": "active"
+    },
+    {
+      "at": "2026-12-16T19:01:36.878Z",
+      "title": "Jewels Match 3 Puzzle: Offline",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-16T18:01:31.214Z"
+  "lastRun": "2026-12-16T19:01:38.378Z"
 }

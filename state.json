@@ -104,9 +104,10 @@
     "googleplay:com.vtwo.athree.epl.gp|active",
     "googleplay:com.smartgames.word.puzzle.block.crush.wonders|active",
     "googleplay:com.gcenter.kingofdefense.merge.tower.td|active",
-    "googleplay:com.swiperylab.resizephotos|active"
+    "googleplay:com.swiperylab.resizephotos|active",
+    "gamerpower:3829|active"
   ],
-  "posts": 105,
+  "posts": 106,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -737,7 +738,13 @@
       "title": "Image Resizer",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-16T16:01:12.688Z",
+      "title": "MOLOKAUST",
+      "store": "itch.io",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-16T15:01:30.756Z"
+  "lastRun": "2026-12-16T16:01:14.188Z"
 }

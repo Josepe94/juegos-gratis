@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:01:17.789Z",
+  "updated": "2026-12-16T02:01:33.540Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -221,6 +221,52 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.vtwo.athree.epl.gp",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Avalar: Raid of Shadow Premium",
+      "description": "Dark Fantasy Squad: RPG de acción y PvP",
+      "developer": "Enigma Publishing Limited",
+      "url": "https://play.google.com/store/apps/details?id=com.vtwo.athree.epl.gp",
+      "image": "https://play-lh.googleusercontent.com/XPanUAjYxxn9HfPFdO6iHzLsslCxam_W2BftbNrF-qdtQvtmUWRjT1CpeuDKETmUZqA0LKaXRfebjPHTPARlffQ",
+      "originalPrice": 0.99,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 1324,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.smartgames.word.puzzle.block.crush.wonders",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Word Game Wonders: Crossword",
+      "description": "Disfruta de más de 2000 niveles únicos, ¡No se requiere conexión a Internet!",
+      "developer": "A.V.A - puzzles games",
+      "url": "https://play.google.com/store/apps/details?id=com.smartgames.word.puzzle.block.crush.wonders",
+      "image": "https://play-lh.googleusercontent.com/IO_H3sdgDhtM-V93ErHwbz78Zf7ZP9H3pVpIQfPlbwWiJsKDm5_pWEteDaIgOpy4QaCfWmmTglGIyIThCn69ow",
+      "originalPrice": 2.69,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.3,
+      "ratingCount": 294,
       "verified": true
     }
   ]

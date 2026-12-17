@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:01:35.533Z",
+  "updated": "2026-12-17T20:11:11.580Z",
   "items": [
     {
       "id": "gamerpower:1482",
@@ -22,6 +22,28 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3334",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Mysterious House",
+      "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+      "url": "https://freebies.indiegala.com/mysterious-house",
+      "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+      "originalPrice": 0.99,
+      "currency": "USD",
+      "worthText": "$0.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T08:53:52.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
       "verified": true
     },
     {
@@ -154,29 +176,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/leaper-pc-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:2204",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Dual Chroma: Academy Carols",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-      "url": "https://galengames.itch.io/academy-carols",
-      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "originalPrice": 2,
-      "currency": "USD",
-      "worthText": "$2.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2023-01-17T20:26:51.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "verified": true
     },
     {

@@ -1,29 +1,6 @@
 {
-  "updated": "2026-12-17T01:01:14.408Z",
+  "updated": "2026-12-17T02:01:17.031Z",
   "items": [
-    {
-      "id": "gamerpower:3829",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "MOLOKAUST",
-      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
-      "url": "https://elp3luca.itch.io/molokaust",
-      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
-      "originalPrice": 10,
-      "currency": "USD",
-      "worthText": "$10.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-10-28T16:45:37.000Z",
-      "endDate": "2026-12-20T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
-      "verified": true
-    },
     {
       "id": "gamerpower:3861",
       "source": "gamerpower",

@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-17T04:01:14.910Z",
+  "updated": "2026-12-17T05:01:15.530Z",
   "items": [
+    {
+      "id": "gamerpower:3829",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "MOLOKAUST",
+      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+      "url": "https://elp3luca.itch.io/molokaust",
+      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+      "originalPrice": 10,
+      "currency": "USD",
+      "worthText": "$10.00",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-28T16:45:37.000Z",
+      "endDate": "2026-12-20T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3861",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Rulebound",
+      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "url": "https://garagemonke.itch.io/rulebound",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "originalPrice": 6.99,
+      "currency": "USD",
+      "worthText": "$6.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:10:28.000Z",
+      "endDate": "2026-12-31T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
+    },
     {
       "id": "gamerpower:1482",
       "source": "gamerpower",
@@ -179,29 +224,6 @@
       "verified": true
     },
     {
-      "id": "gamerpower:2204",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Dual Chroma: Academy Carols",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-      "url": "https://galengames.itch.io/academy-carols",
-      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "originalPrice": 2,
-      "currency": "USD",
-      "worthText": "$2.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2023-01-17T20:26:51.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
-      "verified": true
-    },
-    {
       "id": "googleplay:com.gcenter.kingofdefense.merge.tower.td",
       "source": "googleplay",
       "store": "Google Play",
@@ -245,29 +267,6 @@
       ],
       "rating": 4.6,
       "ratingCount": 1326,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.swiperylab.resizephotos",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Image Resizer",
-      "description": "Cambio de tamaño de imagen para cambiar el tamaño, recortar, rotar, voltear, cambiar ppp de una foto o una imagen de forma masiva",
-      "developer": "SwiperyLab",
-      "url": "https://play.google.com/store/apps/details?id=com.swiperylab.resizephotos",
-      "image": "https://play-lh.googleusercontent.com/MPuRilqFd6iNbZWgJwxIuNiNEfia8Osk9TMW60onr_IBz4Vs0GabQ8pPM_PTpnKmlHk9n2jilVKOIuIDat1n",
-      "originalPrice": 3.29,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.5,
-      "ratingCount": 1097,
       "verified": true
     },
     {

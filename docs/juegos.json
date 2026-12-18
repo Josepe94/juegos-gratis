@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:01:11.630Z",
+  "updated": "2026-12-18T08:01:19.919Z",
   "items": [
     {
       "id": "gamerpower:3829",
@@ -267,6 +267,29 @@
       ],
       "rating": 4.7,
       "ratingCount": 2644,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.osheden.distraction.free.icon.pack",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Distraction Icon Pack",
+      "description": "Sin fondo • Colores apagados • Minimalista y vintage",
+      "developer": "OSheden Design",
+      "url": "https://play.google.com/store/apps/details?id=com.osheden.distraction.free.icon.pack",
+      "image": "https://play-lh.googleusercontent.com/RU2PM72omdXQt8yVTOI5SAvVUfmw2wGOrcgG6-EAH_19RKkIwHjxFzGN38owo7b2v3cmoep4ATC2TMD_Z-GcbQ",
+      "originalPrice": 1.09,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 441,
       "verified": true
     }
   ]

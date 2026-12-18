@@ -106,9 +106,10 @@
     "googleplay:com.gcenter.kingofdefense.merge.tower.td|active",
     "googleplay:com.swiperylab.resizephotos|active",
     "gamerpower:3829|active",
-    "googleplay:com.playtake.puzzle.match3|active"
+    "googleplay:com.playtake.puzzle.match3|active",
+    "googleplay:com.undeadslayer.afour.epl.gp|active"
   ],
-  "posts": 107,
+  "posts": 108,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -751,7 +752,13 @@
       "title": "Jewels Match 3 Puzzle: Offline",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-18T02:01:27.065Z",
+      "title": "Undead Slayer: Offline Premium",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-18T01:01:13.430Z"
+  "lastRun": "2026-12-18T02:01:28.565Z"
 }

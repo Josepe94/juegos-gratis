@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-18T01:01:13.430Z",
+  "updated": "2026-12-18T02:01:28.565Z",
   "items": [
+    {
+      "id": "gamerpower:3829",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "MOLOKAUST",
+      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+      "url": "https://elp3luca.itch.io/molokaust",
+      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+      "originalPrice": 10,
+      "currency": "USD",
+      "worthText": "$10.00",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-28T16:45:37.000Z",
+      "endDate": "2026-12-20T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "verified": true
+    },
     {
       "id": "gamerpower:3861",
       "source": "gamerpower",
@@ -21,6 +44,29 @@
         "Itch.io"
       ],
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:1482",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Will Glow the Wisp (itchio)",
+      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-11T10:38:44.000Z",
+      "endDate": "2027-01-05T23:59:59.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
       "verified": true
     },
     {
@@ -224,15 +270,15 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.vtwo.athree.epl.gp",
+      "id": "googleplay:com.undeadslayer.afour.epl.gp",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Avalar: Raid of Shadow Premium",
-      "description": "Dark Fantasy Squad: RPG de acción y PvP",
+      "title": "Undead Slayer: Offline Premium",
+      "description": "Juego de rol de acción sin conexión: ¡sobrevive a los ejércitos de no muertos y desata el poder épico del roguelike!",
       "developer": "Enigma Publishing Limited",
-      "url": "https://play.google.com/store/apps/details?id=com.vtwo.athree.epl.gp",
-      "image": "https://play-lh.googleusercontent.com/XPanUAjYxxn9HfPFdO6iHzLsslCxam_W2BftbNrF-qdtQvtmUWRjT1CpeuDKETmUZqA0LKaXRfebjPHTPARlffQ",
-      "originalPrice": 0.99,
+      "url": "https://play.google.com/store/apps/details?id=com.undeadslayer.afour.epl.gp",
+      "image": "https://play-lh.googleusercontent.com/jgnSXMbcHM3XEpQdO-8CVS8TpyfQvpw93HIkciB3nXM3AFMQCVQc92mnikEmPZ2UceIgId0sOKRNnc7CfIpC",
+      "originalPrice": 1.09,
       "currency": "EUR",
       "worthText": null,
       "type": "mobilegame",
@@ -242,8 +288,8 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.6,
-      "ratingCount": 1326,
+      "rating": 4.7,
+      "ratingCount": 2644,
       "verified": true
     },
     {

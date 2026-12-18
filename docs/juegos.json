@@ -1,29 +1,6 @@
 {
-  "updated": "2026-12-18T04:01:25.583Z",
+  "updated": "2026-12-18T05:01:17.710Z",
   "items": [
-    {
-      "id": "gamerpower:3829",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "MOLOKAUST",
-      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
-      "url": "https://elp3luca.itch.io/molokaust",
-      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
-      "originalPrice": 10,
-      "currency": "USD",
-      "worthText": "$10.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-10-28T16:45:37.000Z",
-      "endDate": "2026-12-20T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
-      "verified": true
-    },
     {
       "id": "gamerpower:3861",
       "source": "gamerpower",
@@ -201,29 +178,6 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.gcenter.kingofdefense.merge.tower.td",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "King of Defense Premium",
-      "description": "Únete a la aventura en el mundo de fantasía para proteger el hermoso reino.",
-      "developer": "JoyUp",
-      "url": "https://play.google.com/store/apps/details?id=com.gcenter.kingofdefense.merge.tower.td",
-      "image": "https://play-lh.googleusercontent.com/iqI9JfbsUAXD_3mdyrhuZnqcWijz7_cstFMJGoczl6D_YbH0c0R3JgowMDv9gUwKP6YUsP_eJijN1gwdKF00oTY",
-      "originalPrice": 3.09,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.5,
-      "ratingCount": 11719,
-      "verified": true
-    },
-    {
       "id": "googleplay:com.undeadslayer.afour.epl.gp",
       "source": "googleplay",
       "store": "Google Play",
@@ -247,29 +201,6 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.swiperylab.resizephotos",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Image Resizer",
-      "description": "Cambio de tamaño de imagen para cambiar el tamaño, recortar, rotar, voltear, cambiar ppp de una foto o una imagen de forma masiva",
-      "developer": "SwiperyLab",
-      "url": "https://play.google.com/store/apps/details?id=com.swiperylab.resizephotos",
-      "image": "https://play-lh.googleusercontent.com/MPuRilqFd6iNbZWgJwxIuNiNEfia8Osk9TMW60onr_IBz4Vs0GabQ8pPM_PTpnKmlHk9n2jilVKOIuIDat1n",
-      "originalPrice": 3.29,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.5,
-      "ratingCount": 1107,
-      "verified": true
-    },
-    {
       "id": "googleplay:com.playtake.puzzle.match3",
       "source": "googleplay",
       "store": "Google Play",
@@ -290,29 +221,6 @@
       ],
       "rating": 4.5,
       "ratingCount": 407,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.smartgames.word.puzzle.block.crush.wonders",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Word Game Wonders: Crossword",
-      "description": "Disfruta de más de 2000 niveles únicos, ¡No se requiere conexión a Internet!",
-      "developer": "A.V.A - puzzles games",
-      "url": "https://play.google.com/store/apps/details?id=com.smartgames.word.puzzle.block.crush.wonders",
-      "image": "https://play-lh.googleusercontent.com/IO_H3sdgDhtM-V93ErHwbz78Zf7ZP9H3pVpIQfPlbwWiJsKDm5_pWEteDaIgOpy4QaCfWmmTglGIyIThCn69ow",
-      "originalPrice": 2.69,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.3,
-      "ratingCount": 295,
       "verified": true
     }
   ]

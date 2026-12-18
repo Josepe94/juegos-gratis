@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-18T05:01:17.710Z",
+  "updated": "2026-12-18T06:01:12.427Z",
   "items": [
+    {
+      "id": "gamerpower:3829",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "MOLOKAUST",
+      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+      "url": "https://elp3luca.itch.io/molokaust",
+      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+      "originalPrice": 10,
+      "currency": "USD",
+      "worthText": "$10.00",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-28T16:45:37.000Z",
+      "endDate": "2026-12-20T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "verified": true
+    },
     {
       "id": "gamerpower:3861",
       "source": "gamerpower",
@@ -198,29 +221,6 @@
       ],
       "rating": 4.7,
       "ratingCount": 2644,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.playtake.puzzle.match3",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Jewels Match 3 Puzzle: Offline",
-      "description": "Relajante rompecabezas de combinar 3 joyas con niveles adictivos. Juega sin conexión cuando quieras.",
-      "developer": "PlayTake Studios",
-      "url": "https://play.google.com/store/apps/details?id=com.playtake.puzzle.match3",
-      "image": "https://play-lh.googleusercontent.com/J6h2hM4beLIRRja6bUxLvRRfgCMkN8nOdmSMj2mBX7467yCxnaPeTE_mIrZGr6inw-AjRma7h1AY519yPO3omQ",
-      "originalPrice": 3.89,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.5,
-      "ratingCount": 407,
       "verified": true
     }
   ]

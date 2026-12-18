@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:01:22.134Z",
+  "updated": "2026-12-18T15:01:22.730Z",
   "items": [
     {
       "id": "gamerpower:3829",
@@ -22,6 +22,28 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3894",
+      "source": "gamerpower",
+      "store": "GOG",
+      "title": "Circle Empires",
+      "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
+      "url": "https://www.gog.com/en/game/circle_empires",
+      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+      "originalPrice": 8.99,
+      "currency": "USD",
+      "worthText": "$8.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-18T09:14:15.000Z",
+      "endDate": "2026-12-21T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "GOG"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
       "verified": true
     },
     {

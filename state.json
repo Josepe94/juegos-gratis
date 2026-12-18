@@ -108,9 +108,10 @@
     "gamerpower:3829|active",
     "googleplay:com.playtake.puzzle.match3|active",
     "googleplay:com.undeadslayer.afour.epl.gp|active",
-    "googleplay:com.osheden.distraction.free.icon.pack|active"
+    "googleplay:com.osheden.distraction.free.icon.pack|active",
+    "gamerpower:3894|active"
   ],
-  "posts": 109,
+  "posts": 110,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -765,7 +766,13 @@
       "title": "Distraction Icon Pack",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-18T15:01:21.230Z",
+      "title": "Circle Empires",
+      "store": "GOG",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-18T14:01:22.134Z"
+  "lastRun": "2026-12-18T15:01:22.730Z"
 }

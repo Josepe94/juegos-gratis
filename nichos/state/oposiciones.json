@@ -185,9 +185,10 @@
   "borm:https://www.borm.es/services/anuncio/847006/pdf",
   "borm:https://www.borm.es/services/anuncio/847007/pdf",
   "borm:https://www.borm.es/services/anuncio/847020/pdf",
-  "borm:https://www.borm.es/services/anuncio/847027/pdf"
+  "borm:https://www.borm.es/services/anuncio/847027/pdf",
+  "boe:BOE-A-2026-26606"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-19T06:01:18.187Z"
+ "lastRun": "2026-12-19T06:52:44.068Z"
 }

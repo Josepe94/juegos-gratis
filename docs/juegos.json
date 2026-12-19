@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:01:19.318Z",
+  "updated": "2026-12-19T04:01:19.383Z",
   "items": [
     {
       "id": "gamerpower:3894",
@@ -21,28 +21,6 @@
         "GOG"
       ],
       "sourceUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3861",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Rulebound",
-      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-      "url": "https://garagemonke.itch.io/rulebound",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-      "originalPrice": 6.99,
-      "currency": "USD",
-      "worthText": "$6.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:10:28.000Z",
-      "endDate": "2026-12-31T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "verified": true
     },
     {
@@ -265,7 +243,30 @@
         "Android"
       ],
       "rating": 4.6,
-      "ratingCount": 74145,
+      "ratingCount": 74143,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.amoledwatchfaces.gradient",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Gradient Watch Face",
+      "description": "Esfera de reloj Wear OS animada con degradado con fuente digital grande y BG negro verdadero",
+      "developer": "amoledwatchfaces™",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.gradient",
+      "image": "https://play-lh.googleusercontent.com/sGrRhbnUwsteJzsFAcZCVv1EpQXt78TVLm8EI6behmwWVfP7rl1E3lAuBTcTvrIJged9bUCOEL_z3WzwaCzjA2s",
+      "originalPrice": 1.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.3,
+      "ratingCount": 613,
       "verified": true
     },
     {

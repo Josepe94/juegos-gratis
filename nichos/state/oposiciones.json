@@ -181,9 +181,13 @@
   "borm:https://www.borm.es/services/anuncio/846992/pdf",
   "borm:https://www.borm.es/services/anuncio/846995/pdf",
   "boe:BOE-A-2026-26507",
-  "boe:BOE-A-2026-26508"
+  "boe:BOE-A-2026-26508",
+  "borm:https://www.borm.es/services/anuncio/847006/pdf",
+  "borm:https://www.borm.es/services/anuncio/847007/pdf",
+  "borm:https://www.borm.es/services/anuncio/847020/pdf",
+  "borm:https://www.borm.es/services/anuncio/847027/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-18T23:01:16.648Z"
+ "lastRun": "2026-12-19T00:01:25.926Z"
 }

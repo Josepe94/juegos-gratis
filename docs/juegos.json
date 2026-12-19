@@ -1,27 +1,26 @@
 {
-  "updated": "2026-12-19T16:01:38.974Z",
+  "updated": "2026-12-19T16:57:01.080Z",
   "items": [
     {
-      "id": "gamerpower:3829",
+      "id": "gamerpower:3894",
       "source": "gamerpower",
-      "store": "itch.io",
-      "title": "MOLOKAUST",
-      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
-      "url": "https://elp3luca.itch.io/molokaust",
-      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
-      "originalPrice": 10,
+      "store": "GOG",
+      "title": "Circle Empires",
+      "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
+      "url": "https://www.gog.com/en/game/circle_empires",
+      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+      "originalPrice": 8.99,
       "currency": "USD",
-      "worthText": "$10.00",
+      "worthText": "$8.99",
       "type": "game",
       "status": "active",
-      "startDate": "2026-10-28T16:45:37.000Z",
-      "endDate": "2026-12-20T23:59:00.000Z",
+      "startDate": "2026-12-18T09:14:15.000Z",
+      "endDate": "2026-12-21T23:59:00.000Z",
       "platforms": [
         "PC",
-        "Itch.io",
-        "DRM-Free"
+        "GOG"
       ],
-      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "sourceUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
       "verified": true
     },
     {
@@ -44,29 +43,6 @@
         "Itch.io"
       ],
       "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:1482",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Will Glow the Wisp (itchio)",
-      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
-      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
-      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-11T10:38:44.000Z",
-      "endDate": "2027-01-05T23:59:59.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
       "verified": true
     },
     {
@@ -221,29 +197,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/leaper-pc-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:2204",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Dual Chroma: Academy Carols",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-      "url": "https://galengames.itch.io/academy-carols",
-      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "originalPrice": 2,
-      "currency": "USD",
-      "worthText": "$2.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2023-01-17T20:26:51.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "verified": true
     },
     {

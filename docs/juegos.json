@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-20T00:01:50.229Z",
+  "updated": "2026-12-20T01:01:17.759Z",
   "items": [
+    {
+      "id": "gamerpower:3829",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "MOLOKAUST",
+      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+      "url": "https://elp3luca.itch.io/molokaust",
+      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+      "originalPrice": 10,
+      "currency": "USD",
+      "worthText": "$10.00",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-28T16:45:37.000Z",
+      "endDate": "2026-12-20T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "verified": true
+    },
     {
       "id": "gamerpower:3894",
       "source": "gamerpower",
@@ -24,28 +47,6 @@
       "verified": true
     },
     {
-      "id": "gamerpower:3861",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Rulebound",
-      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-      "url": "https://garagemonke.itch.io/rulebound",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-      "originalPrice": 6.99,
-      "currency": "USD",
-      "worthText": "$6.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-11-27T18:10:28.000Z",
-      "endDate": "2026-12-31T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "verified": true
-    },
-    {
       "id": "gamerpower:1482",
       "source": "gamerpower",
       "store": "itch.io",
@@ -66,6 +67,73 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3900",
+      "source": "gamerpower",
+      "store": "Xbox",
+      "title": "Bebok Invasion (Xbox)",
+      "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
+      "url": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4",
+      "image": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
+      "originalPrice": 4.49,
+      "currency": "USD",
+      "worthText": "$4.49",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-19T18:55:28.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "Xbox Series X|S",
+        "Xbox One"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3334",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Mysterious House",
+      "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+      "url": "https://freebies.indiegala.com/mysterious-house",
+      "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+      "originalPrice": 0.99,
+      "currency": "USD",
+      "worthText": "$0.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T08:53:52.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3346",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "My Darkest Witch",
+      "description": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+      "url": "https://freebies.indiegala.com/my-darkest-witch",
+      "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+      "originalPrice": 4.99,
+      "currency": "USD",
+      "worthText": "$4.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-30T13:33:46.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
       "verified": true
     },
     {
@@ -113,6 +181,28 @@
       "verified": true
     },
     {
+      "id": "gamerpower:3328",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Best Plumber",
+      "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+      "url": "https://freebies.indiegala.com/best-plumber",
+      "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-09-25T13:41:01.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/best-plumber-pc-giveaway",
+      "verified": true
+    },
+    {
       "id": "gamerpower:3324",
       "source": "gamerpower",
       "store": "IndieGala",
@@ -135,26 +225,25 @@
       "verified": true
     },
     {
-      "id": "gamerpower:2204",
+      "id": "gamerpower:3316",
       "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Dual Chroma: Academy Carols",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-      "url": "https://galengames.itch.io/academy-carols",
-      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "originalPrice": 2,
+      "store": "IndieGala",
+      "title": "Leaper",
+      "description": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
+      "url": "https://freebies.indiegala.com/leaper",
+      "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
+      "originalPrice": 4.99,
       "currency": "USD",
-      "worthText": "$2.00",
+      "worthText": "$4.99",
       "type": "game",
       "status": "active",
-      "startDate": "2023-01-17T20:26:51.000Z",
+      "startDate": "2026-08-26T07:55:48.000Z",
       "endDate": null,
       "platforms": [
         "PC",
-        "Itch.io",
         "DRM-Free"
       ],
-      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "sourceUrl": "https://www.gamerpower.com/leaper-pc-giveaway",
       "verified": true
     },
     {

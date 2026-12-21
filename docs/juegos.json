@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:01:13.038Z",
+  "updated": "2026-12-21T05:01:17.766Z",
   "items": [
     {
       "id": "gamerpower:3894",
@@ -21,6 +21,29 @@
         "GOG"
       ],
       "sourceUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:1482",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Will Glow the Wisp (itchio)",
+      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-11T10:38:44.000Z",
+      "endDate": "2027-01-05T23:59:59.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
       "verified": true
     },
     {
@@ -224,29 +247,6 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.space.shooter.alien.galaxyattack",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Space Shooter: Galaxy Attack",
-      "description": "Versión Premium. Defiende tu galaxia de los invasores alienígenas.",
-      "developer": "Unicorn Studio Official",
-      "url": "https://play.google.com/store/apps/details?id=com.space.shooter.alien.galaxyattack",
-      "image": "https://play-lh.googleusercontent.com/evWqM1V5ii6fWV-lbewpYp2SCPYnA3fZ-0cutPk8T8_joRbJkIJFlUWAhbBgvaw1xzG0okDFecdwopq_3WoX",
-      "originalPrice": 1.19,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.1,
-      "ratingCount": 53856,
-      "verified": true
-    },
-    {
       "id": "googleplay:com.ANOOGAMES.SudokuMasterPremiumOffline",
       "source": "googleplay",
       "store": "Google Play",
@@ -313,52 +313,6 @@
       ],
       "rating": 4.7,
       "ratingCount": 4407,
-      "verified": true
-    },
-    {
-      "id": "googleplay:bubble.level.ruler.pro",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Nivel de burbuja PRO",
-      "description": "Nivel de burbuja simple y preciso para probar el nivel o la plomada",
-      "developer": "1 Bit",
-      "url": "https://play.google.com/store/apps/details?id=bubble.level.ruler.pro",
-      "image": "https://play-lh.googleusercontent.com/cklDakVnX-eQY0xYQIJ1yLnrAo6_wTKZLmdfGFXsHVeUdHjeHrx2TWa6Xw---GcHfIo3YCsb0TEKYObAiCp2sg",
-      "originalPrice": 2.79,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.5,
-      "ratingCount": 1499,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.HolyCow.MysticPillars",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Mystic Pillars X Kantara",
-      "description": "¡Relajante y buen ejercicio para tu mente! Rompecabezas adictivos con música relajante.",
-      "developer": "Holy Cow Games",
-      "url": "https://play.google.com/store/apps/details?id=com.HolyCow.MysticPillars",
-      "image": "https://play-lh.googleusercontent.com/SCgCYaJ20W1d5eHALm3fd6AjWwBqNGFrvX7PaWpnhG73LYX0cJr6F3z0GDqBkikpnJoNtvoYOZs9Mc143JI2xw",
-      "originalPrice": 3.79,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.3,
-      "ratingCount": 1400,
       "verified": true
     }
   ]

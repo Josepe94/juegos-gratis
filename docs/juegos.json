@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:01:28.470Z",
+  "updated": "2026-12-21T03:01:22.683Z",
   "items": [
     {
       "id": "gamerpower:3894",
@@ -21,6 +21,28 @@
         "GOG"
       ],
       "sourceUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3861",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Rulebound",
+      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "url": "https://garagemonke.itch.io/rulebound",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "originalPrice": 6.99,
+      "currency": "USD",
+      "worthText": "$6.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-11-27T18:10:28.000Z",
+      "endDate": "2026-12-31T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "verified": true
     },
     {
@@ -290,29 +312,6 @@
       ],
       "rating": 4.5,
       "ratingCount": 4841,
-      "verified": true
-    },
-    {
-      "id": "googleplay:coocent.app.tools.soundmeter.noisedetector.pro",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Medidor de sonido y detector",
-      "description": "El medidor de sonido PRO sensible ayuda a detectar la contaminación acústica",
-      "developer": "Tools Dev",
-      "url": "https://play.google.com/store/apps/details?id=coocent.app.tools.soundmeter.noisedetector.pro",
-      "image": "https://play-lh.googleusercontent.com/SUuPI7lXiEdtabJldnNiR6YDBqNtr3ra_fe-Q07FNJaxIhF8NQGhLxKcg1tIjyn-kfE96ran9jFkj1vywy1i7g",
-      "originalPrice": 3.29,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.6,
-      "ratingCount": 2087,
       "verified": true
     },
     {

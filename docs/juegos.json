@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:01:36.458Z",
+  "updated": "2026-12-22T17:01:53.066Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -44,29 +44,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3900",
-      "source": "gamerpower",
-      "store": "Xbox",
-      "title": "Bebok Invasion (Xbox)",
-      "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
-      "url": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4",
-      "image": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
-      "originalPrice": 4.49,
-      "currency": "USD",
-      "worthText": "$4.49",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-19T18:55:28.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "Xbox Series X|S",
-        "Xbox One"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
       "verified": true
     },
     {
@@ -133,50 +110,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3331",
-      "source": "gamerpower",
-      "store": "IndieGala",
-      "title": "Last Room",
-      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
-      "url": "https://freebies.indiegala.com/last-room",
-      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
-      "originalPrice": 29.99,
-      "currency": "USD",
-      "worthText": "$29.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-10-19T11:58:10.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3328",
-      "source": "gamerpower",
-      "store": "IndieGala",
-      "title": "Best Plumber",
-      "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
-      "url": "https://freebies.indiegala.com/best-plumber",
-      "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
-      "originalPrice": 29.99,
-      "currency": "USD",
-      "worthText": "$29.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-09-25T13:41:01.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/best-plumber-pc-giveaway",
       "verified": true
     },
     {

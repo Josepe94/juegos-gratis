@@ -196,9 +196,11 @@
   "boe:BOE-A-2026-26699",
   "boe:BOE-A-2026-26700",
   "borm:https://www.borm.es/services/anuncio/847075/pdf",
-  "borm:https://www.borm.es/services/anuncio/847077/pdf"
+  "borm:https://www.borm.es/services/anuncio/847077/pdf",
+  "boe:BOE-A-2026-26804",
+  "boe:BOE-A-2026-26809"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-22T06:01:48.122Z"
+ "lastRun": "2026-12-22T07:01:20.409Z"
 }

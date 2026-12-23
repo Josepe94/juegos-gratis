@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:01:38.971Z",
+  "updated": "2026-12-23T07:01:29.974Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -224,26 +224,26 @@
       "verified": true
     },
     {
-      "id": "googleplay:app.tools.soundmeter.decibel.noisedetector.pro",
+      "id": "googleplay:com.gtm.trafficpuzzlepremium",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Medidor de sonido y decibelios",
-      "description": "Mida el ruido ambiental con un medidor de sonido y conozca el valor de decibeles",
-      "developer": "Tools Dev",
-      "url": "https://play.google.com/store/apps/details?id=app.tools.soundmeter.decibel.noisedetector.pro",
-      "image": "https://play-lh.googleusercontent.com/iTo6AAhrvKRQEbB8lR7XKBafKeT1RpUCg1pBT-s45s-FLx1hDcPKIjGUA8ec44BgRkjQXrOVKR_3yCA8KoN2WA",
-      "originalPrice": 3.29,
+      "title": "Traffic Jam Cars Puzzle Legend",
+      "description": "Increíble y adictivo juego de Match 3, rompecabezas de tráfico y escape de tráfico.",
+      "developer": "MobGame Pte. Ltd.",
+      "url": "https://play.google.com/store/apps/details?id=com.gtm.trafficpuzzlepremium",
+      "image": "https://play-lh.googleusercontent.com/1Dwn_yIPib-X5BufKbkNtAIlw_0-tl3cDQJFDGc5rFXwEDmoOkaGpTIZHC1aLCGH6nzuJ_yuxvr3tKpNqdzF",
+      "originalPrice": 5.99,
       "currency": "EUR",
       "worthText": null,
-      "type": "app",
+      "type": "mobilegame",
       "status": "active",
       "startDate": null,
       "endDate": null,
       "platforms": [
         "Android"
       ],
-      "rating": 4.7,
-      "ratingCount": 4408,
+      "rating": 4.2,
+      "ratingCount": 1440,
       "verified": true
     },
     {
@@ -289,7 +289,30 @@
         "Android"
       ],
       "rating": 4.8,
-      "ratingCount": 881,
+      "ratingCount": 882,
+      "verified": true
+    },
+    {
+      "id": "googleplay:coocent.app.tools.light.flashlight.pro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Linterna LED brillante Pro",
+      "description": "La linterna le guía con brújula digital y bajo consumo de batería",
+      "developer": "Tools Dev",
+      "url": "https://play.google.com/store/apps/details?id=coocent.app.tools.light.flashlight.pro",
+      "image": "https://play-lh.googleusercontent.com/x_-_bRnNRUFOkADswJaEJ6g641w47WbP4ALqw7Tlmqgn7pOt_qIjt3J2M_Xb0B8U349XPyiZ4FiocJNHNZW3",
+      "originalPrice": 3.39,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 582,
       "verified": true
     },
     {

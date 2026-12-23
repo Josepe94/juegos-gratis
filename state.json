@@ -116,9 +116,10 @@
     "googleplay:com.ANOOGAMES.SudokuMasterPremiumOffline|active",
     "googleplay:com.HolyCow.MysticPillars|active",
     "googleplay:net.eefan.star|active",
-    "googleplay:com.superclay.vipbalcan|active"
+    "googleplay:com.superclay.vipbalcan|active",
+    "googleplay:com.gtm.trafficpuzzlepremium|active"
   ],
-  "posts": 117,
+  "posts": 118,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -821,7 +822,13 @@
       "title": "[VIP] Mr. Balcan Idle",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-23T07:01:28.474Z",
+      "title": "Traffic Jam Cars Puzzle Legend",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-23T06:01:38.971Z"
+  "lastRun": "2026-12-23T07:01:29.974Z"
 }

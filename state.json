@@ -114,9 +114,10 @@
     "gamerpower:3900|active",
     "googleplay:com.space.shooter.alien.galaxyattack|active",
     "googleplay:com.ANOOGAMES.SudokuMasterPremiumOffline|active",
-    "googleplay:com.HolyCow.MysticPillars|active"
+    "googleplay:com.HolyCow.MysticPillars|active",
+    "googleplay:net.eefan.star|active"
   ],
-  "posts": 115,
+  "posts": 116,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -807,7 +808,13 @@
       "title": "Mystic Pillars X Kantara",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-23T03:01:20.211Z",
+      "title": "Star Rover - Guía del cielo",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-23T02:01:24.234Z"
+  "lastRun": "2026-12-23T03:01:21.711Z"
 }

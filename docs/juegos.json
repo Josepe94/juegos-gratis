@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:01:24.234Z",
+  "updated": "2026-12-23T03:01:21.711Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -244,6 +244,29 @@
       ],
       "rating": 4.7,
       "ratingCount": 4408,
+      "verified": true
+    },
+    {
+      "id": "googleplay:net.eefan.star",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Star Rover - Guía del cielo",
+      "description": "Localiza estrellas y planetas",
+      "developer": "EEFan Inc.",
+      "url": "https://play.google.com/store/apps/details?id=net.eefan.star",
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZCuaOvYlatcjwHL_WZ4JWkg8Ho14AWVOZMsd0_EXX4rmx_SnsN0_fU6gNwD5e4jMhyuBXrcZIYY91knbrx31Nx0N-J8w",
+      "originalPrice": 2.29,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 905,
       "verified": true
     },
     {

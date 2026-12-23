@@ -198,9 +198,19 @@
   "borm:https://www.borm.es/services/anuncio/847075/pdf",
   "borm:https://www.borm.es/services/anuncio/847077/pdf",
   "boe:BOE-A-2026-26804",
-  "boe:BOE-A-2026-26809"
+  "boe:BOE-A-2026-26809",
+  "borm:https://www.borm.es/services/anuncio/847100/pdf",
+  "borm:https://www.borm.es/services/anuncio/847102/pdf",
+  "borm:https://www.borm.es/services/anuncio/847103/pdf",
+  "borm:https://www.borm.es/services/anuncio/847109/pdf",
+  "borm:https://www.borm.es/services/anuncio/847110/pdf",
+  "borm:https://www.borm.es/services/anuncio/847116/pdf",
+  "borm:https://www.borm.es/services/anuncio/847119/pdf",
+  "borm:https://www.borm.es/services/anuncio/847121/pdf",
+  "borm:https://www.borm.es/services/anuncio/847122/pdf",
+  "borm:https://www.borm.es/services/anuncio/847123/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-22T23:01:22.320Z"
+ "lastRun": "2026-12-23T00:01:32.783Z"
 }

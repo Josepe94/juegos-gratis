@@ -115,9 +115,10 @@
     "googleplay:com.space.shooter.alien.galaxyattack|active",
     "googleplay:com.ANOOGAMES.SudokuMasterPremiumOffline|active",
     "googleplay:com.HolyCow.MysticPillars|active",
-    "googleplay:net.eefan.star|active"
+    "googleplay:net.eefan.star|active",
+    "googleplay:com.superclay.vipbalcan|active"
   ],
-  "posts": 116,
+  "posts": 117,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -814,7 +815,13 @@
       "title": "Star Rover - Guía del cielo",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-23T05:01:20.241Z",
+      "title": "[VIP] Mr. Balcan Idle",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-23T04:01:21.542Z"
+  "lastRun": "2026-12-23T05:01:21.741Z"
 }

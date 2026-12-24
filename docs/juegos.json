@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:01:22.362Z",
+  "updated": "2026-12-24T08:01:14.795Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -312,7 +312,7 @@
         "Android"
       ],
       "rating": 4.4,
-      "ratingCount": 904,
+      "ratingCount": 905,
       "verified": true
     },
     {
@@ -359,29 +359,6 @@
       ],
       "rating": 4.4,
       "ratingCount": 583,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.swiperylab.speedupvideo",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Video Speed Editor",
-      "description": "Creador y editor de videos en cámara lenta y acelerada. Modificador y controlador de velocidad de video.",
-      "developer": "SwiperyLab",
-      "url": "https://play.google.com/store/apps/details?id=com.swiperylab.speedupvideo",
-      "image": "https://play-lh.googleusercontent.com/HnSI-3HzhDGq9r2AxCvbqZ-rY8S3RbhmWdXwWQGOArMH6NYxA0ZIRTonTbY7YYXxT7MgMj01brPX3k4nh9tQGA",
-      "originalPrice": 5.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.4,
-      "ratingCount": 398,
       "verified": true
     }
   ]

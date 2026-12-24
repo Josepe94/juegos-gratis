@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:01:23.686Z",
+  "updated": "2026-12-24T04:01:37.004Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -247,6 +247,29 @@
       "verified": true
     },
     {
+      "id": "googleplay:com.tryoniarts.brickbreakerplus.noads",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Bricks Breaker Pro",
+      "description": "Presentamos el juego más adictivo y que mata el tiempo: Bricks Breaker Pro",
+      "developer": "TRYONI ARTS",
+      "url": "https://play.google.com/store/apps/details?id=com.tryoniarts.brickbreakerplus.noads",
+      "image": "https://play-lh.googleusercontent.com/qovM04NXgdhd_X5Rzrm7BSpRzwOsGZGCt8mVWfUD5lNd8xnLdS99bjtb2k02sIR2-UEA8gBj0s0rWgUFnpBgjQ",
+      "originalPrice": 4.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.3,
+      "ratingCount": 5532,
+      "verified": true
+    },
+    {
       "id": "googleplay:com.gtm.trafficpuzzlepremium",
       "source": "googleplay",
       "store": "Google Play",
@@ -358,7 +381,7 @@
         "Android"
       ],
       "rating": 4.4,
-      "ratingCount": 397,
+      "ratingCount": 398,
       "verified": true
     }
   ]

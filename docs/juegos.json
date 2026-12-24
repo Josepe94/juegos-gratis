@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:01:28.796Z",
+  "updated": "2026-12-24T02:01:23.505Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -221,6 +221,29 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.hazegames.fractalspacetv",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Fractal Space HD",
+      "description": "Usa tu cerebro, Jetpack y Taser para escapar de una misteriosa estación espacial",
+      "developer": "Haze Games",
+      "url": "https://play.google.com/store/apps/details?id=com.hazegames.fractalspacetv",
+      "image": "https://play-lh.googleusercontent.com/LJN9Dup0B1RLaCaP7f9tgGGWR5OJiZtoWCv46cAoQzW7zljLb05qmVEAKN22WhxoxCHd1BWCacmgQCvFGQbz",
+      "originalPrice": 2.19,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.8,
+      "ratingCount": 9367,
       "verified": true
     },
     {

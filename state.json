@@ -117,9 +117,10 @@
     "googleplay:com.HolyCow.MysticPillars|active",
     "googleplay:net.eefan.star|active",
     "googleplay:com.superclay.vipbalcan|active",
-    "googleplay:com.gtm.trafficpuzzlepremium|active"
+    "googleplay:com.gtm.trafficpuzzlepremium|active",
+    "googleplay:com.hazegames.fractalspacetv|active"
   ],
-  "posts": 118,
+  "posts": 119,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -828,7 +829,13 @@
       "title": "Traffic Jam Cars Puzzle Legend",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-24T02:01:22.004Z",
+      "title": "Fractal Space HD",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-24T01:01:28.796Z"
+  "lastRun": "2026-12-24T02:01:23.505Z"
 }

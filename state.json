@@ -121,9 +121,17 @@
     "googleplay:com.hazegames.fractalspacetv|active",
     "googleplay:com.tryoniarts.brickbreakerplus.noads|active",
     "googleplay:pravbeseda.spendcontrol.premium|active",
-    "gamerpower:819|active"
+    "gamerpower:819|active",
+    "gamerpower:3432|active",
+    "gamerpower:3765|active",
+    "gamerpower:3910|active",
+    "gamerpower:3697|active",
+    "gamerpower:3676|active",
+    "gamerpower:3096|active",
+    "gamerpower:3628|active",
+    "gamerpower:3771|active"
   ],
-  "posts": 122,
+  "posts": 130,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -856,7 +864,55 @@
       "title": "Exit Limbo: Opening",
       "store": "IndieGala",
       "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:34.527Z",
+      "title": "Saga of the Moon Priestess",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:36.692Z",
+      "title": "Poubelle City",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:38.847Z",
+      "title": "Memoria",
+      "store": "GOG",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:40.995Z",
+      "title": "NIGHTBELL",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:43.163Z",
+      "title": "Dire Echo (itchio)",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:45.353Z",
+      "title": "Madness Inside",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:47.628Z",
+      "title": "Liminal Lane",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T15:01:49.811Z",
+      "title": "Liminal Space Holiday",
+      "store": "itch.io",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-25T14:01:25.388Z"
+  "lastRun": "2026-12-25T15:01:51.312Z"
 }

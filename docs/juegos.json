@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:01:23.129Z",
+  "updated": "2026-12-25T09:01:21.519Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -221,29 +221,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "googleplay:net.defensezone3.ultra",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Defense Zone 3 Ultra HD",
-      "description": "Continuación del juego de acción y estrategia: nuevas armas, paisajes, opciones.",
-      "developer": "HC GLOBAL DISTRIBUTION LIMITED",
-      "url": "https://play.google.com/store/apps/details?id=net.defensezone3.ultra",
-      "image": "https://play-lh.googleusercontent.com/m3RXDzcGX6lZNc8pBWOGRjXCfgA7IbH8TYskXmGmLBNT_Ok27_d7kFUanM5ExdWwDXUz_fItJ0yXCexXn9eL6NE",
-      "originalPrice": 2.69,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.7,
-      "ratingCount": 38269,
       "verified": true
     },
     {

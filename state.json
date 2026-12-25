@@ -129,9 +129,17 @@
     "gamerpower:3676|active",
     "gamerpower:3096|active",
     "gamerpower:3628|active",
-    "gamerpower:3771|active"
+    "gamerpower:3771|active",
+    "gamerpower:3913|active",
+    "gamerpower:3595|active",
+    "gamerpower:3553|active",
+    "gamerpower:3914|active",
+    "gamerpower:3912|active",
+    "gamerpower:3911|active",
+    "gamerpower:3386|active",
+    "gamerpower:1669|active"
   ],
-  "posts": 130,
+  "posts": 138,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -912,7 +920,55 @@
       "title": "Liminal Space Holiday",
       "store": "itch.io",
       "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:26.003Z",
+      "title": "Hotdog Killer",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:28.023Z",
+      "title": "The Lost Painter (itchio)",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:29.694Z",
+      "title": "Sleep Demon (Itchio)",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:31.730Z",
+      "title": "Labyrinthine Dreams",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:33.741Z",
+      "title": "What Happened to Squad 7",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:36.092Z",
+      "title": "Easy as Pi",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:38.134Z",
+      "title": "Maze Burrow",
+      "store": "itch.io",
+      "status": "active"
+    },
+    {
+      "at": "2026-12-25T16:01:40.115Z",
+      "title": "Assassin at Crimson Keep",
+      "store": "itch.io",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-25T15:01:51.312Z"
+  "lastRun": "2026-12-25T16:01:41.617Z"
 }

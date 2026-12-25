@@ -120,9 +120,10 @@
     "googleplay:com.gtm.trafficpuzzlepremium|active",
     "googleplay:com.hazegames.fractalspacetv|active",
     "googleplay:com.tryoniarts.brickbreakerplus.noads|active",
-    "googleplay:pravbeseda.spendcontrol.premium|active"
+    "googleplay:pravbeseda.spendcontrol.premium|active",
+    "gamerpower:819|active"
   ],
-  "posts": 121,
+  "posts": 122,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -849,7 +850,13 @@
       "title": "¿Cuánto puedo gastar?",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-25T14:01:23.888Z",
+      "title": "Exit Limbo: Opening",
+      "store": "IndieGala",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-25T13:01:21.986Z"
+  "lastRun": "2026-12-25T14:01:25.388Z"
 }

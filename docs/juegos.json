@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:01:33.490Z",
+  "updated": "2026-12-25T02:01:26.346Z",
   "items": [
     {
       "id": "gamerpower:3861",
@@ -224,15 +224,15 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.hazegames.fractalspacetv",
+      "id": "googleplay:net.defensezone3.ultra",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Fractal Space HD",
-      "description": "Usa tu cerebro, Jetpack y Taser para escapar de una misteriosa estación espacial",
-      "developer": "Haze Games",
-      "url": "https://play.google.com/store/apps/details?id=com.hazegames.fractalspacetv",
-      "image": "https://play-lh.googleusercontent.com/LJN9Dup0B1RLaCaP7f9tgGGWR5OJiZtoWCv46cAoQzW7zljLb05qmVEAKN22WhxoxCHd1BWCacmgQCvFGQbz",
-      "originalPrice": 2.19,
+      "title": "Defense Zone 3 Ultra HD",
+      "description": "Continuación del juego de acción y estrategia: nuevas armas, paisajes, opciones.",
+      "developer": "HC GLOBAL DISTRIBUTION LIMITED",
+      "url": "https://play.google.com/store/apps/details?id=net.defensezone3.ultra",
+      "image": "https://play-lh.googleusercontent.com/m3RXDzcGX6lZNc8pBWOGRjXCfgA7IbH8TYskXmGmLBNT_Ok27_d7kFUanM5ExdWwDXUz_fItJ0yXCexXn9eL6NE",
+      "originalPrice": 2.69,
       "currency": "EUR",
       "worthText": null,
       "type": "mobilegame",
@@ -242,20 +242,20 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.8,
-      "ratingCount": 9367,
+      "rating": 4.7,
+      "ratingCount": 38270,
       "verified": true
     },
     {
-      "id": "googleplay:com.tryoniarts.brickbreakerplus.noads",
+      "id": "googleplay:com.infinity.traffix",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Bricks Breaker Pro",
-      "description": "Presentamos el juego más adictivo y que mata el tiempo: Bricks Breaker Pro",
-      "developer": "TRYONI ARTS",
-      "url": "https://play.google.com/store/apps/details?id=com.tryoniarts.brickbreakerplus.noads",
-      "image": "https://play-lh.googleusercontent.com/qovM04NXgdhd_X5Rzrm7BSpRzwOsGZGCt8mVWfUD5lNd8xnLdS99bjtb2k02sIR2-UEA8gBj0s0rWgUFnpBgjQ",
-      "originalPrice": 4.49,
+      "title": "Traffix: Simulador de Tráfico",
+      "description": "Controla el tráfico. Decide cuándo pueden pasar los autos y evita choques",
+      "developer": "Infinity Games, Lda",
+      "url": "https://play.google.com/store/apps/details?id=com.infinity.traffix",
+      "image": "https://play-lh.googleusercontent.com/PxXPq831lEfp6YjEgnaa8J7PJsly7tMg0i2Jawf7Mdho8q5810caHNy7l0KxYVMeHO-9dX5tvcVMXwVSgDrpqmA",
+      "originalPrice": 2.39,
       "currency": "EUR",
       "worthText": null,
       "type": "mobilegame",
@@ -265,100 +265,8 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.3,
-      "ratingCount": 5532,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.gtm.trafficpuzzlepremium",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Traffic Jam Cars Puzzle Legend",
-      "description": "Increíble y adictivo juego de Match 3, rompecabezas de tráfico y escape de tráfico.",
-      "developer": "MobGame Pte. Ltd.",
-      "url": "https://play.google.com/store/apps/details?id=com.gtm.trafficpuzzlepremium",
-      "image": "https://play-lh.googleusercontent.com/1Dwn_yIPib-X5BufKbkNtAIlw_0-tl3cDQJFDGc5rFXwEDmoOkaGpTIZHC1aLCGH6nzuJ_yuxvr3tKpNqdzF",
-      "originalPrice": 5.99,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.2,
-      "ratingCount": 1442,
-      "verified": true
-    },
-    {
-      "id": "googleplay:net.eefan.star",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Star Rover - Guía del cielo",
-      "description": "Localiza estrellas y planetas",
-      "developer": "EEFan Inc.",
-      "url": "https://play.google.com/store/apps/details?id=net.eefan.star",
-      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZCuaOvYlatcjwHL_WZ4JWkg8Ho14AWVOZMsd0_EXX4rmx_SnsN0_fU6gNwD5e4jMhyuBXrcZIYY91knbrx31Nx0N-J8w",
-      "originalPrice": 2.29,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.4,
-      "ratingCount": 916,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.superclay.vipbalcan",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "[VIP] Mr. Balcan Idle",
-      "description": "Paquete VIP increíble con un valor aproximado de 10.000 dólares por 1000 días.",
-      "developer": "SUPERCLAY Inc",
-      "url": "https://play.google.com/store/apps/details?id=com.superclay.vipbalcan",
-      "image": "https://play-lh.googleusercontent.com/Aw1WmK-skmjg8njkE6K0tjSWIMfpENO_fgzQEQKyUedFr_3n-gahrPHgNcrtRqMSYjQHkB-Foy7L2zaj7QFCUok",
-      "originalPrice": 9.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.8,
-      "ratingCount": 882,
-      "verified": true
-    },
-    {
-      "id": "googleplay:coocent.app.tools.light.flashlight.pro",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Linterna LED brillante Pro",
-      "description": "La linterna le guía con brújula digital y bajo consumo de batería",
-      "developer": "Tools Dev",
-      "url": "https://play.google.com/store/apps/details?id=coocent.app.tools.light.flashlight.pro",
-      "image": "https://play-lh.googleusercontent.com/x_-_bRnNRUFOkADswJaEJ6g641w47WbP4ALqw7Tlmqgn7pOt_qIjt3J2M_Xb0B8U349XPyiZ4FiocJNHNZW3",
-      "originalPrice": 3.39,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.4,
-      "ratingCount": 585,
+      "rating": 4.7,
+      "ratingCount": 21039,
       "verified": true
     }
   ]

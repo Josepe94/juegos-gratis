@@ -222,9 +222,10 @@
   "borm:https://www.borm.es/services/anuncio/847158/pdf",
   "borm:https://www.borm.es/services/anuncio/847161/pdf",
   "boe:BOE-A-2026-27055",
-  "boe:BOE-A-2026-27071"
+  "boe:BOE-A-2026-27071",
+  "boe:BOE-A-2026-27159"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-25T06:52:15.335Z"
+ "lastRun": "2026-12-25T07:01:17.457Z"
 }

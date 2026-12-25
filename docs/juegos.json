@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:01:19.712Z",
+  "updated": "2026-12-25T22:46:31.866Z",
   "items": [
     {
       "id": "gamerpower:3432",
@@ -297,6 +297,73 @@
       "verified": true
     },
     {
+      "id": "gamerpower:3912",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "What Happened to Squad 7",
+      "description": "What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It's free on itch.io during the winter sale. Dig into what happened to them — if you dare.",
+      "url": "https://bluescarfgames.itch.io/what-happened-to-squad-7",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+      "originalPrice": 1.99,
+      "currency": "USD",
+      "worthText": "$1.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-25T08:37:00.000Z",
+      "endDate": "2027-01-05T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3911",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Easy as Pi",
+      "description": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
+      "url": "https://snugpig.itch.io/easy-as-pi",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+      "originalPrice": 3.14,
+      "currency": "USD",
+      "worthText": "$3.14",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-23T09:42:34.000Z",
+      "endDate": "2027-01-05T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3386",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Maze Burrow",
+      "description": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
+      "url": "https://kimimaru.itch.io/maze-burrow",
+      "image": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+      "originalPrice": 2.99,
+      "currency": "USD",
+      "worthText": "$2.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-23T08:01:47.000Z",
+      "endDate": "2027-01-05T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+      "verified": true
+    },
+    {
       "id": "gamerpower:1669",
       "source": "gamerpower",
       "store": "itch.io",
@@ -539,7 +606,7 @@
         "Android"
       ],
       "rating": 4.7,
-      "ratingCount": 21040,
+      "ratingCount": 21041,
       "verified": true
     },
     {

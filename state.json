@@ -138,9 +138,10 @@
     "gamerpower:3911|active",
     "gamerpower:3386|active",
     "gamerpower:1669|active",
-    "googleplay:com.infinity.railways|active"
+    "googleplay:com.infinity.railways|active",
+    "googleplay:com.pdf.reader.editor.viewer.pro|active"
   ],
-  "posts": 139,
+  "posts": 140,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -975,7 +976,13 @@
       "title": "Railways - Simulador de tren",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-26T04:01:26.797Z",
+      "title": "PDF Reader & Editor PRO",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-26T03:01:21.646Z"
+  "lastRun": "2026-12-26T04:01:28.298Z"
 }

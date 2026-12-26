@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:01:21.646Z",
+  "updated": "2026-12-26T04:01:28.298Z",
   "items": [
     {
       "id": "gamerpower:3910",
@@ -561,6 +561,29 @@
       ],
       "rating": 4.3,
       "ratingCount": 3182,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.pdf.reader.editor.viewer.pro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "PDF Reader & Editor PRO",
+      "description": "Lee, edita, escanea, firma, combina, comprime y convierte archivos PDF en una sola aplicación.",
+      "developer": "Apps360 Team",
+      "url": "https://play.google.com/store/apps/details?id=com.pdf.reader.editor.viewer.pro",
+      "image": "https://play-lh.googleusercontent.com/l2spyCqQovdO1SZtwRR4vnErLV5VmA0TvpFAchWi1M5P_BvqNmX1zTnkjecDuPaNBqimzBwff-opLvr8Q1oiAw",
+      "originalPrice": 6.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.7,
+      "ratingCount": 2466,
       "verified": true
     },
     {

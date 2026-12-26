@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:01:19.775Z",
+  "updated": "2026-12-26T02:01:27.493Z",
   "items": [
     {
       "id": "gamerpower:3910",
@@ -295,75 +295,6 @@
       "verified": true
     },
     {
-      "id": "gamerpower:3386",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Maze Burrow",
-      "description": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
-      "url": "https://kimimaru.itch.io/maze-burrow",
-      "image": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-23T08:01:47.000Z",
-      "endDate": "2027-01-05T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:1669",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Assassin at Crimson Keep",
-      "description": "Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!",
-      "url": "https://shadowglass.itch.io/assassin-at-crimson-keep",
-      "image": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
-      "originalPrice": 4.99,
-      "currency": "USD",
-      "worthText": "$4.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-23T09:20:43.000Z",
-      "endDate": "2027-01-05T23:59:59.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:1482",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Will Glow the Wisp (itchio)",
-      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
-      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
-      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-11T10:38:44.000Z",
-      "endDate": "2027-01-05T23:59:59.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
-      "verified": true
-    },
-    {
       "id": "gamerpower:819",
       "source": "gamerpower",
       "store": "IndieGala",
@@ -541,14 +472,14 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.infinity.traffix",
+      "id": "googleplay:com.infinity.railways",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "Traffix: Simulador de Tráfico",
-      "description": "Controla el tráfico. Decide cuándo pueden pasar los autos y evita choques",
+      "title": "Railways - Simulador de tren",
+      "description": "Gestiona todos los ferrocarriles en este juego de simulador de trenes inmersivo",
       "developer": "Infinity Games, Lda",
-      "url": "https://play.google.com/store/apps/details?id=com.infinity.traffix",
-      "image": "https://play-lh.googleusercontent.com/PxXPq831lEfp6YjEgnaa8J7PJsly7tMg0i2Jawf7Mdho8q5810caHNy7l0KxYVMeHO-9dX5tvcVMXwVSgDrpqmA",
+      "url": "https://play.google.com/store/apps/details?id=com.infinity.railways",
+      "image": "https://play-lh.googleusercontent.com/idYJAPWl722ypKhPCJRKqzNtkmferqg102RTjakRzNJGYhBgyR784os0gRg_kzr0m00G5W2_KjiXDBD76Kx5gDk",
       "originalPrice": 2.39,
       "currency": "EUR",
       "worthText": null,
@@ -559,8 +490,8 @@
       "platforms": [
         "Android"
       ],
-      "rating": 4.7,
-      "ratingCount": 21043,
+      "rating": 4.3,
+      "ratingCount": 3182,
       "verified": true
     },
     {

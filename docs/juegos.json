@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:01:46.584Z",
+  "updated": "2026-12-26T08:01:22.246Z",
   "items": [
     {
       "id": "gamerpower:3910",
@@ -408,6 +408,28 @@
       "verified": true
     },
     {
+      "id": "gamerpower:3346",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "My Darkest Witch",
+      "description": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+      "url": "https://freebies.indiegala.com/my-darkest-witch",
+      "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+      "originalPrice": 4.99,
+      "currency": "USD",
+      "worthText": "$4.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-30T13:33:46.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
+      "verified": true
+    },
+    {
       "id": "gamerpower:3340",
       "source": "gamerpower",
       "store": "IndieGala",
@@ -449,6 +471,28 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3328",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Best Plumber",
+      "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+      "url": "https://freebies.indiegala.com/best-plumber",
+      "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-09-25T13:41:01.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/best-plumber-pc-giveaway",
       "verified": true
     },
     {

@@ -1,52 +1,6 @@
 {
-  "updated": "2026-12-25T23:01:18.009Z",
+  "updated": "2026-12-26T00:01:29.160Z",
   "items": [
-    {
-      "id": "gamerpower:3432",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Saga of the Moon Priestess",
-      "description": "Download Saga of the Moon Priestess for free via Itch.io! Saga of the Moon Priestess is a 2d retro top-down adventure game inspired by 16-bit classics.",
-      "url": "https://pixel-trash.itch.io/saga-of-the-moon-priestess",
-      "image": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
-      "originalPrice": 5.99,
-      "currency": "USD",
-      "worthText": "$5.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-25T09:07:06.000Z",
-      "endDate": "2026-12-25T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/saga-of-the-moon-priestess-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3765",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Poubelle City",
-      "description": "Download Poubelle City for free via Itch.io! Poubelle City is a 2d narrative adventure game with funny characters.",
-      "url": "https://rono-ok.itch.io/poubelle-city",
-      "image": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-      "originalPrice": 3.99,
-      "currency": "USD",
-      "worthText": "$3.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-23T11:22:34.000Z",
-      "endDate": "2026-12-25T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/poubelle-city-itch-io-giveaway",
-      "verified": true
-    },
     {
       "id": "gamerpower:3910",
       "source": "gamerpower",

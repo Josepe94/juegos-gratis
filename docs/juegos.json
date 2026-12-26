@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:01:28.298Z",
+  "updated": "2026-12-26T05:01:23.624Z",
   "items": [
     {
       "id": "gamerpower:3910",
@@ -541,29 +541,6 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.infinity.railways",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Railways - Simulador de tren",
-      "description": "Gestiona todos los ferrocarriles en este juego de simulador de trenes inmersivo",
-      "developer": "Infinity Games, Lda",
-      "url": "https://play.google.com/store/apps/details?id=com.infinity.railways",
-      "image": "https://play-lh.googleusercontent.com/idYJAPWl722ypKhPCJRKqzNtkmferqg102RTjakRzNJGYhBgyR784os0gRg_kzr0m00G5W2_KjiXDBD76Kx5gDk",
-      "originalPrice": 2.39,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.3,
-      "ratingCount": 3182,
-      "verified": true
-    },
-    {
       "id": "googleplay:com.pdf.reader.editor.viewer.pro",
       "source": "googleplay",
       "store": "Google Play",
@@ -607,6 +584,29 @@
       ],
       "rating": 4.2,
       "ratingCount": 2321,
+      "verified": true
+    },
+    {
+      "id": "googleplay:speaker.cleaner.remove.water.eject.fix.sound",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Clear Wave - Water Eject Pro",
+      "description": "Remove water and dust to fix your device with a speaker cleaner, water eject app",
+      "developer": "Appchi",
+      "url": "https://play.google.com/store/apps/details?id=speaker.cleaner.remove.water.eject.fix.sound",
+      "image": "https://play-lh.googleusercontent.com/uBpnikOh2RmBN9_VWA70HqofOqdGB8eWJdF21pT5XvlTGtj9zmdFPutJfzc12Q9Ryb-Z3sJnPO-JrTSl5KksZ7g",
+      "originalPrice": 2.29,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.5,
+      "ratingCount": 1492,
       "verified": true
     }
   ]

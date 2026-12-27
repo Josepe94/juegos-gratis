@@ -139,9 +139,10 @@
     "gamerpower:3386|active",
     "gamerpower:1669|active",
     "googleplay:com.infinity.railways|active",
-    "googleplay:com.pdf.reader.editor.viewer.pro|active"
+    "googleplay:com.pdf.reader.editor.viewer.pro|active",
+    "googleplay:com.watchfacestudio.awfrun|active"
   ],
-  "posts": 140,
+  "posts": 141,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -982,7 +983,13 @@
       "title": "PDF Reader & Editor PRO",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-27T07:01:26.806Z",
+      "title": "RUN PRO: Watch face",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-27T06:01:24.740Z"
+  "lastRun": "2026-12-27T07:01:28.306Z"
 }

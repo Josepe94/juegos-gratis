@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:01:37.580Z",
+  "updated": "2026-12-27T19:40:14.665Z",
   "items": [
     {
       "id": "gamerpower:3910",
@@ -364,28 +364,6 @@
       "verified": true
     },
     {
-      "id": "gamerpower:819",
-      "source": "gamerpower",
-      "store": "IndieGala",
-      "title": "Exit Limbo: Opening",
-      "description": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
-      "url": "https://freebies.indiegala.com/exit-limbo-opening",
-      "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
-      "originalPrice": 6.99,
-      "currency": "USD",
-      "worthText": "$6.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-25T08:36:43.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/exit-limbo-opening-pc",
-      "verified": true
-    },
-    {
       "id": "gamerpower:3334",
       "source": "gamerpower",
       "store": "IndieGala",
@@ -427,28 +405,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3340",
-      "source": "gamerpower",
-      "store": "IndieGala",
-      "title": "ANCIENT EVIL",
-      "description": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
-      "url": "https://freebies.indiegala.com/ancient-evil",
-      "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
-      "originalPrice": 4.99,
-      "currency": "USD",
-      "worthText": "$4.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-10-26T11:04:23.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
       "verified": true
     },
     {

@@ -230,9 +230,24 @@
   "borm:https://www.borm.es/services/anuncio/847190/pdf",
   "borm:https://www.borm.es/services/anuncio/847191/pdf",
   "borm:https://www.borm.es/services/anuncio/847192/pdf",
-  "borm:https://www.borm.es/services/anuncio/847218/pdf"
+  "borm:https://www.borm.es/services/anuncio/847218/pdf",
+  "boe:BOE-A-2026-27348",
+  "boe:BOE-A-2026-27349",
+  "boe:BOE-A-2026-27350",
+  "boe:BOE-A-2026-27352",
+  "boe:BOE-A-2026-27356",
+  "boe:BOE-A-2026-27358",
+  "boe:BOE-A-2026-27359",
+  "boe:BOE-A-2026-27360",
+  "boe:BOE-A-2026-27361",
+  "boe:BOE-A-2026-27362",
+  "boe:BOE-A-2026-27363",
+  "boe:BOE-A-2026-27364",
+  "boe:BOE-A-2026-27365",
+  "boe:BOE-A-2026-27366",
+  "boe:BOE-A-2026-27367"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-28T06:01:21.328Z"
+ "lastRun": "2026-12-28T07:01:44.081Z"
 }

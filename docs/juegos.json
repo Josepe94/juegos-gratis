@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:01:21.143Z",
+  "updated": "2026-12-28T04:01:23.434Z",
   "items": [
     {
       "id": "gamerpower:3910",
@@ -541,6 +541,29 @@
       "verified": true
     },
     {
+      "id": "googleplay:com.pgstudio.bowmasters.rpg.shooting.monster",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Asesino de Monstruos Pro",
+      "description": "Se un heroe y lucha contra el mal! Usa armas y magia! Mejor horror aventura!",
+      "developer": "Gem Jam",
+      "url": "https://play.google.com/store/apps/details?id=com.pgstudio.bowmasters.rpg.shooting.monster",
+      "image": "https://play-lh.googleusercontent.com/SbnodkAlmvrw6UBqAoSVF49N3H5EF58OgcG6LtWgH5Z5JcgDQmZ7zYv1xUyRbR6TdW0oeuJMil9feR7HSlJbYVs",
+      "originalPrice": 1.19,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.1,
+      "ratingCount": 14011,
+      "verified": true
+    },
+    {
       "id": "googleplay:com.pdf.reader.editor.viewer.pro",
       "source": "googleplay",
       "store": "Google Play",
@@ -607,6 +630,29 @@
       ],
       "rating": 4.5,
       "ratingCount": 1499,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.livezen.BurningSky.vip",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Burning Sky VIP",
+      "description": "¡Domina los combates aéreos con los mejores cazas! Un shooter 3D estilo arcade.",
+      "developer": "SHMUP Games",
+      "url": "https://play.google.com/store/apps/details?id=com.livezen.BurningSky.vip",
+      "image": "https://play-lh.googleusercontent.com/Atj-pZ2tuJ_dpg3XG48wDL15EjsJmBGU-NxpRjSRnROrgsVU8_Ja7tWFvFAK68ZzlqFD4c7uRPxFwKmb28OdTg",
+      "originalPrice": 1.99,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 1149,
       "verified": true
     },
     {

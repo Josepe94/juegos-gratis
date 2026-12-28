@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:01:23.434Z",
+  "updated": "2026-12-28T05:01:26.614Z",
   "items": [
     {
       "id": "gamerpower:3910",
@@ -676,6 +676,29 @@
       ],
       "rating": 4.6,
       "ratingCount": 494,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.panotogomo.iconpack.net.white",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Circle Net White - Icon Pack",
+      "description": "Circle Net White es un paquete de iconos / cambiador de iconos para Nova, Evie y más.",
+      "developer": "GomoTheGom",
+      "url": "https://play.google.com/store/apps/details?id=com.panotogomo.iconpack.net.white",
+      "image": "https://play-lh.googleusercontent.com/XLOlhGBcJlbDhXbZESaLd5BMKU0BQSPGPSWtVsHvRUoTCa6aLB41MdKcTAWoY8xJ3bvzDy998M6ZiGsUCqRyfg",
+      "originalPrice": 1.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 249,
       "verified": true
     }
   ]

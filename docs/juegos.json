@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:01:42.714Z",
+  "updated": "2026-12-29T02:01:40.989Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -430,28 +430,6 @@
       "verified": true
     },
     {
-      "id": "gamerpower:3331",
-      "source": "gamerpower",
-      "store": "IndieGala",
-      "title": "Last Room",
-      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
-      "url": "https://freebies.indiegala.com/last-room",
-      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
-      "originalPrice": 29.99,
-      "currency": "USD",
-      "worthText": "$29.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-10-19T11:58:10.000Z",
-      "endDate": null,
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
-      "verified": true
-    },
-    {
       "id": "gamerpower:3328",
       "source": "gamerpower",
       "store": "IndieGala",
@@ -542,49 +520,26 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.pdf.reader.editor.viewer.pro",
+      "id": "googleplay:com.cscmobi.cooking.love",
       "source": "googleplay",
       "store": "Google Play",
-      "title": "PDF Reader & Editor PRO",
-      "description": "Lee, edita, escanea, firma, combina, comprime y convierte archivos PDF en una sola aplicación.",
-      "developer": "Apps360 Team",
-      "url": "https://play.google.com/store/apps/details?id=com.pdf.reader.editor.viewer.pro",
-      "image": "https://play-lh.googleusercontent.com/l2spyCqQovdO1SZtwRR4vnErLV5VmA0TvpFAchWi1M5P_BvqNmX1zTnkjecDuPaNBqimzBwff-opLvr8Q1oiAw",
-      "originalPrice": 6.49,
+      "title": "Cooking Kawaii: cocina",
+      "description": "Cocina y sirve comida increíble en todo el mundo.",
+      "developer": "CSCMobi Studios",
+      "url": "https://play.google.com/store/apps/details?id=com.cscmobi.cooking.love",
+      "image": "https://play-lh.googleusercontent.com/jZ8SWFUCGcOXGeS9N5qwinMXiYdzRYM6MjsfZueTM2txu1sIeOwYvaHy9gHxLTtHYXpZdYxi7QNk1sVI83mG",
+      "originalPrice": 1.09,
       "currency": "EUR",
       "worthText": null,
-      "type": "app",
+      "type": "mobilegame",
       "status": "active",
       "startDate": null,
       "endDate": null,
       "platforms": [
         "Android"
       ],
-      "rating": 4.7,
-      "ratingCount": 2495,
-      "verified": true
-    },
-    {
-      "id": "googleplay:speaker.cleaner.remove.water.eject.fix.sound",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Clear Wave - Water Eject Pro",
-      "description": "Remove water and dust to fix your device with a speaker cleaner, water eject app",
-      "developer": "Appchi",
-      "url": "https://play.google.com/store/apps/details?id=speaker.cleaner.remove.water.eject.fix.sound",
-      "image": "https://play-lh.googleusercontent.com/uBpnikOh2RmBN9_VWA70HqofOqdGB8eWJdF21pT5XvlTGtj9zmdFPutJfzc12Q9Ryb-Z3sJnPO-JrTSl5KksZ7g",
-      "originalPrice": 2.29,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.5,
-      "ratingCount": 1500,
+      "rating": 4.4,
+      "ratingCount": 7502,
       "verified": true
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:01:40.989Z",
+  "updated": "2026-12-29T03:01:38.348Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -430,6 +430,28 @@
       "verified": true
     },
     {
+      "id": "gamerpower:3331",
+      "source": "gamerpower",
+      "store": "IndieGala",
+      "title": "Last Room",
+      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+      "url": "https://freebies.indiegala.com/last-room",
+      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+      "originalPrice": 29.99,
+      "currency": "USD",
+      "worthText": "$29.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-10-19T11:58:10.000Z",
+      "endDate": null,
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
+      "verified": true
+    },
+    {
       "id": "gamerpower:3328",
       "source": "gamerpower",
       "store": "IndieGala",
@@ -540,6 +562,29 @@
       ],
       "rating": 4.4,
       "ratingCount": 7502,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.tapuniverse.businesscardmaker",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Business Card Maker: Logo Card",
+      "description": "Aplicación para crear tarjetas de visita, crear tarjetas de presentación qr y personalizar tarjetas de presentación",
+      "developer": "TAPUNIVERSE",
+      "url": "https://play.google.com/store/apps/details?id=com.tapuniverse.businesscardmaker",
+      "image": "https://play-lh.googleusercontent.com/PBWgd3gjzRJ4tj2zqw2J9HwowY1q9Vam3J6jhexyYnVeL9O17O33WUTEkNI0BHTY7MJoiNaKx6j2LTsaUiv7mQM",
+      "originalPrice": 5.99,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 1761,
       "verified": true
     },
     {

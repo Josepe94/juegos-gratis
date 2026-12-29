@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:01:32.821Z",
+  "updated": "2026-12-29T06:01:20.280Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -608,29 +608,6 @@
       ],
       "rating": 4.6,
       "ratingCount": 1149,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.watchfacestudio.awfrun",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "RUN PRO: Watch face",
-      "description": "Fondo negro verdadero, esfera de fitness y compatible con batería para Wear OS.",
-      "developer": "amoledwatchfaces™",
-      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfrun",
-      "image": "https://play-lh.googleusercontent.com/Yi4VQgyVwysT00Gcsa3pw9rrOMf1W_8Y0RZlgkb8zikQ-Ue4TT1TdgUYzRJsoXlQYhBaZTcj1kodpgAtgSAaig",
-      "originalPrice": 1.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.6,
-      "ratingCount": 494,
       "verified": true
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:05:13.910Z",
+  "updated": "2026-12-30T07:01:40.521Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -519,29 +519,6 @@
       "verified": true
     },
     {
-      "id": "googleplay:com.cscmobi.cooking.love",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Cooking Kawaii: cocina",
-      "description": "Cocina y sirve comida increíble en todo el mundo.",
-      "developer": "CSCMobi Studios",
-      "url": "https://play.google.com/store/apps/details?id=com.cscmobi.cooking.love",
-      "image": "https://play-lh.googleusercontent.com/jZ8SWFUCGcOXGeS9N5qwinMXiYdzRYM6MjsfZueTM2txu1sIeOwYvaHy9gHxLTtHYXpZdYxi7QNk1sVI83mG",
-      "originalPrice": 1.09,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.4,
-      "ratingCount": 7504,
-      "verified": true
-    },
-    {
       "id": "googleplay:com.catlab.cookglobalvip",
       "source": "googleplay",
       "store": "Google Play",
@@ -585,6 +562,52 @@
       ],
       "rating": 4.6,
       "ratingCount": 1761,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.cscmobi.merge.cafe.premium",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Merge Cafe Premium -Home Decor",
+      "description": "¡Bienvenidos al café de Cindy! Merge Cafe: ¡Un nuevo y delicioso juego lleno de emoción!",
+      "developer": "CSCMobi Studios",
+      "url": "https://play.google.com/store/apps/details?id=com.cscmobi.merge.cafe.premium",
+      "image": "https://play-lh.googleusercontent.com/IFz2AGXal6ehBwK70AkadBXRrX4sQUYcfVVSrBlObQY28Gc5t4oeAt0XESyYFOPqMNEYfAS5aNN5XdYGjAYY1g",
+      "originalPrice": 5.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.5,
+      "ratingCount": 1215,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.amoledwatchfaces.widgets1",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Widgets Watch Face",
+      "description": "Complicación personalizada 8x. Esfera del reloj Wear OS personalizable y compatible con batería.",
+      "developer": "amoledwatchfaces™",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.widgets1",
+      "image": "https://play-lh.googleusercontent.com/dy4hNQeSdh4UI0rgzKc2hr5G7-i7EfnhbUahW3I9foUTbd_bvf609QnB2RcjPaugc54nlWMONqkJDrAcWMYR",
+      "originalPrice": 1.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 243,
       "verified": true
     }
   ]

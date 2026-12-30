@@ -140,9 +140,10 @@
     "gamerpower:1669|active",
     "googleplay:com.infinity.railways|active",
     "googleplay:com.pdf.reader.editor.viewer.pro|active",
-    "googleplay:com.watchfacestudio.awfrun|active"
+    "googleplay:com.watchfacestudio.awfrun|active",
+    "googleplay:com.amoledwatchfaces.widgets1|active"
   ],
-  "posts": 141,
+  "posts": 142,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -989,7 +990,13 @@
       "title": "RUN PRO: Watch face",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-30T07:01:39.019Z",
+      "title": "Widgets Watch Face",
+      "store": "Google Play",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-30T06:05:13.910Z"
+  "lastRun": "2026-12-30T07:01:40.521Z"
 }

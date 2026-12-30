@@ -141,9 +141,10 @@
     "googleplay:com.infinity.railways|active",
     "googleplay:com.pdf.reader.editor.viewer.pro|active",
     "googleplay:com.watchfacestudio.awfrun|active",
-    "googleplay:com.amoledwatchfaces.widgets1|active"
+    "googleplay:com.amoledwatchfaces.widgets1|active",
+    "gamerpower:3921|active"
   ],
-  "posts": 142,
+  "posts": 143,
   "history": [
     {
       "at": "2026-11-12T04:24:28.935Z",
@@ -996,7 +997,13 @@
       "title": "Widgets Watch Face",
       "store": "Google Play",
       "status": "active"
+    },
+    {
+      "at": "2026-12-30T15:01:22.725Z",
+      "title": "Anna's Quest",
+      "store": "GOG",
+      "status": "active"
     }
   ],
-  "lastRun": "2026-12-30T14:10:48.296Z"
+  "lastRun": "2026-12-30T15:01:24.225Z"
 }

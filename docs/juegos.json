@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:01:42.598Z",
+  "updated": "2026-12-30T17:01:22.940Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -204,6 +204,28 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3921",
+      "source": "gamerpower",
+      "store": "GOG",
+      "title": "Anna's Quest",
+      "description": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
+      "url": "https://www.gog.com/en/game/annas_quest",
+      "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+      "originalPrice": 19.99,
+      "currency": "USD",
+      "worthText": "$19.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-30T09:12:17.000Z",
+      "endDate": "2027-01-02T23:59:00.000Z",
+      "platforms": [
+        "PC",
+        "GOG"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/annas-quest-gog-giveaway",
       "verified": true
     },
     {

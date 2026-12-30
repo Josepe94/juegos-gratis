@@ -277,9 +277,15 @@
   "boe:BOE-A-2026-27444",
   "boe:BOE-A-2026-27445",
   "boe:BOE-A-2026-27446",
-  "boe:BOE-A-2026-27452"
+  "boe:BOE-A-2026-27452",
+  "borm:https://www.borm.es/services/anuncio/847307/pdf",
+  "borm:https://www.borm.es/services/anuncio/847334/pdf",
+  "borm:https://www.borm.es/services/anuncio/847336/pdf",
+  "borm:https://www.borm.es/services/anuncio/847337/pdf",
+  "borm:https://www.borm.es/services/anuncio/847340/pdf",
+  "borm:https://www.borm.es/services/anuncio/847342/pdf"
  ],
  "lastBoe": null,
  "previews": 5,
- "lastRun": "2026-12-29T23:01:21.750Z"
+ "lastRun": "2026-12-30T00:01:27.323Z"
 }

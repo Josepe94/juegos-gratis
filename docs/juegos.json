@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:01:26.500Z",
+  "updated": "2026-12-30T03:01:23.068Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -538,7 +538,30 @@
         "Android"
       ],
       "rating": 4.4,
-      "ratingCount": 7502,
+      "ratingCount": 7503,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.catlab.cookglobalvip",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Cooking Quest: Las aventuras d",
+      "description": "¡Consigue recetas de todo el mundo para aabar teniendo el food truck definitivo!",
+      "developer": "Cat Lab",
+      "url": "https://play.google.com/store/apps/details?id=com.catlab.cookglobalvip",
+      "image": "https://play-lh.googleusercontent.com/Kgzj7iDhuaE9vSK-lkZ7p5v6URmwT12oVAtsSTBkIk-7SWZLz-FrKiFh4zwYb0NhZluGb3OldDtwEDXS2UT8Yg",
+      "originalPrice": 1.09,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.3,
+      "ratingCount": 2736,
       "verified": true
     },
     {
@@ -562,29 +585,6 @@
       ],
       "rating": 4.6,
       "ratingCount": 1761,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.panotogomo.iconpack.net.white",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Circle Net White - Icon Pack",
-      "description": "Circle Net White es un paquete de iconos / cambiador de iconos para Nova, Evie y más.",
-      "developer": "GomoTheGom",
-      "url": "https://play.google.com/store/apps/details?id=com.panotogomo.iconpack.net.white",
-      "image": "https://play-lh.googleusercontent.com/XLOlhGBcJlbDhXbZESaLd5BMKU0BQSPGPSWtVsHvRUoTCa6aLB41MdKcTAWoY8xJ3bvzDy998M6ZiGsUCqRyfg",
-      "originalPrice": 1.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.4,
-      "ratingCount": 249,
       "verified": true
     }
   ]

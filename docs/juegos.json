@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:01:40.521Z",
+  "updated": "2026-12-30T08:01:23.564Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -562,29 +562,6 @@
       ],
       "rating": 4.6,
       "ratingCount": 1761,
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.cscmobi.merge.cafe.premium",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Merge Cafe Premium -Home Decor",
-      "description": "¡Bienvenidos al café de Cindy! Merge Cafe: ¡Un nuevo y delicioso juego lleno de emoción!",
-      "developer": "CSCMobi Studios",
-      "url": "https://play.google.com/store/apps/details?id=com.cscmobi.merge.cafe.premium",
-      "image": "https://play-lh.googleusercontent.com/IFz2AGXal6ehBwK70AkadBXRrX4sQUYcfVVSrBlObQY28Gc5t4oeAt0XESyYFOPqMNEYfAS5aNN5XdYGjAYY1g",
-      "originalPrice": 5.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.5,
-      "ratingCount": 1215,
       "verified": true
     },
     {

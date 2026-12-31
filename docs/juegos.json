@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:01:34.261Z",
+  "updated": "2026-12-31T17:01:33.055Z",
   "items": [
     {
       "id": "gamerpower:3697",
@@ -538,29 +538,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.catlab.cookglobalvip",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Cooking Quest: Las aventuras d",
-      "description": "¡Consigue recetas de todo el mundo para aabar teniendo el food truck definitivo!",
-      "developer": "Cat Lab",
-      "url": "https://play.google.com/store/apps/details?id=com.catlab.cookglobalvip",
-      "image": "https://play-lh.googleusercontent.com/Kgzj7iDhuaE9vSK-lkZ7p5v6URmwT12oVAtsSTBkIk-7SWZLz-FrKiFh4zwYb0NhZluGb3OldDtwEDXS2UT8Yg",
-      "originalPrice": 1.09,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "mobilegame",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.3,
-      "ratingCount": 2736,
       "verified": true
     },
     {

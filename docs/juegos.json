@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:01:19.962Z",
+  "updated": "2027-01-01T02:01:20.903Z",
   "items": [
     {
       "id": "gamerpower:3913",
@@ -270,6 +270,29 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
+      "verified": true
+    },
+    {
+      "id": "gamerpower:3096",
+      "source": "gamerpower",
+      "store": "itch.io",
+      "title": "Madness Inside",
+      "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+      "url": "https://zv-games.itch.io/madness-inside",
+      "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+      "originalPrice": 6.99,
+      "currency": "USD",
+      "worthText": "$6.99",
+      "type": "game",
+      "status": "active",
+      "startDate": "2026-12-23T09:03:43.000Z",
+      "endDate": "2027-12-31T23:59:59.000Z",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "sourceUrl": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
       "verified": true
     },
     {

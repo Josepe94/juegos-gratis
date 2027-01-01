@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:22:33.279Z",
+  "updated": "2027-01-01T01:01:19.962Z",
   "items": [
     {
       "id": "gamerpower:3913",
@@ -447,29 +447,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
-      "verified": true
-    },
-    {
-      "id": "googleplay:com.amoledwatchfaces.widgets1",
-      "source": "googleplay",
-      "store": "Google Play",
-      "title": "Widgets Watch Face",
-      "description": "Complicación personalizada 8x. Esfera del reloj Wear OS personalizable y compatible con batería.",
-      "developer": "amoledwatchfaces™",
-      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.widgets1",
-      "image": "https://play-lh.googleusercontent.com/dy4hNQeSdh4UI0rgzKc2hr5G7-i7EfnhbUahW3I9foUTbd_bvf609QnB2RcjPaugc54nlWMONqkJDrAcWMYR",
-      "originalPrice": 1.49,
-      "currency": "EUR",
-      "worthText": null,
-      "type": "app",
-      "status": "active",
-      "startDate": null,
-      "endDate": null,
-      "platforms": [
-        "Android"
-      ],
-      "rating": 4.6,
-      "ratingCount": 247,
       "verified": true
     }
   ]

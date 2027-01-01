@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:01:21.941Z",
+  "updated": "2027-01-01T05:01:31.095Z",
   "items": [
     {
       "id": "gamerpower:3913",
@@ -470,6 +470,29 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "googleplay:alarm.clock.calendar.reminder.pro",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Reminder Pro: Recordatorio",
+      "description": "Versión sin publicidad del recordatorio",
+      "developer": "made easy",
+      "url": "https://play.google.com/store/apps/details?id=alarm.clock.calendar.reminder.pro",
+      "image": "https://play-lh.googleusercontent.com/N4rFvzzN9yjYc9twiG0DnH70h7rKIHkDd7yiHRanXNDRh4p90SLerxzdpPfu5hD1Mczbmx3__3VNSifcyfwu",
+      "originalPrice": 3.79,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.4,
+      "ratingCount": 3353,
       "verified": true
     },
     {

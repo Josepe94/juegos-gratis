@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:01:45.809Z",
+  "updated": "2027-01-01T04:01:21.941Z",
   "items": [
     {
       "id": "gamerpower:3913",
@@ -470,6 +470,52 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.tapuniverse.imageconverter",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Image Converter - HEIC to JPG",
+      "description": "Convierta imágenes a JPG PNG HEIC PDF, admita casi todo tipo de formatos de imágenes",
+      "developer": "TAPUNIVERSE",
+      "url": "https://play.google.com/store/apps/details?id=com.tapuniverse.imageconverter",
+      "image": "https://play-lh.googleusercontent.com/KJ1HzpY8pl3BZHZ1HuNv83Wqj446jiqnwJvS9lL6U_HfrONltle3H4jU8YL-yxk4PEO4WIT7UBQ4UwBWYt7A",
+      "originalPrice": 2.19,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.6,
+      "ratingCount": 2627,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.panotogomo.dockcircle",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "CircleDock 3D - Icon Pack",
+      "description": "CircleDock 3D es un paquete de íconos inspirado en Dock con 5000 ++ íconos",
+      "developer": "GomoTheGom",
+      "url": "https://play.google.com/store/apps/details?id=com.panotogomo.dockcircle",
+      "image": "https://play-lh.googleusercontent.com/pTSL2lT3XM83mqPoSpf5mtnFBfBHOjz1iyBdvT9v_PCwkL4kBBWVxzCxbBMUTrxsKFf6RXjMjAvZn963TxByxgQ",
+      "originalPrice": 1.49,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "app",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4,
+      "ratingCount": 304,
       "verified": true
     }
   ]

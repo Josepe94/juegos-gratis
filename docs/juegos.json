@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:01:37.537Z",
+  "updated": "2027-01-02T02:01:16.925Z",
   "items": [
     {
       "id": "gamerpower:3921",
@@ -356,6 +356,52 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.zitga.ninja.stickman.legends.shadow.wars",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Stickman Legends: Superhéroe",
+      "description": "PREPÁRATE PARA COMBATIR CON TU HÉROE! ADVENTURAR Y CAMBIAR LA BATALLA",
+      "developer": "Putaleng",
+      "url": "https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends.shadow.wars",
+      "image": "https://play-lh.googleusercontent.com/SrcDt6s0YR1sBegEUtQN8lG-4vkZpgMQjgXMij3j6-eM-oNFgHrZZBjD5J1ptZdFnyRwhQB5mQ_kR2W_d3Trtkw",
+      "originalPrice": 1.79,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.2,
+      "ratingCount": 275773,
+      "verified": true
+    },
+    {
+      "id": "googleplay:com.pixelstar.PixelFBladeVIP",
+      "source": "googleplay",
+      "store": "Google Play",
+      "title": "Pixel Blade M VIP",
+      "description": "Juego de rol de acción. ¡Reúne armas y conquista mazmorras!",
+      "developer": "pixelstar",
+      "url": "https://play.google.com/store/apps/details?id=com.pixelstar.PixelFBladeVIP",
+      "image": "https://play-lh.googleusercontent.com/SvusWGW7NkUwClPVU2xBzpm7QVyxBTnyltZ7aPVBCh389VplJvBozQ_XImJZNXnb6-5dEp784zOOvAgH3KiUmA",
+      "originalPrice": 1.79,
+      "currency": "EUR",
+      "worthText": null,
+      "type": "mobilegame",
+      "status": "active",
+      "startDate": null,
+      "endDate": null,
+      "platforms": [
+        "Android"
+      ],
+      "rating": 4.1,
+      "ratingCount": 12847,
       "verified": true
     },
     {

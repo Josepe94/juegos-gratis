@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:01:27.380Z",
+  "updated": "2027-01-02T11:21:41.663Z",
   "items": [
     {
       "id": "gamerpower:3921",
@@ -21,28 +21,6 @@
         "GOG"
       ],
       "sourceUrl": "https://www.gamerpower.com/annas-quest-gog-giveaway",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:3914",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Labyrinthine Dreams",
-      "description": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
-      "url": "https://artbane.itch.io/labyrinthine-dreams",
-      "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
-      "originalPrice": 5,
-      "currency": "USD",
-      "worthText": "$5.00",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-25T09:37:18.000Z",
-      "endDate": "2027-01-05T23:59:00.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
       "verified": true
     },
     {
@@ -133,29 +111,6 @@
         "DRM-Free"
       ],
       "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
-      "verified": true
-    },
-    {
-      "id": "gamerpower:1482",
-      "source": "gamerpower",
-      "store": "itch.io",
-      "title": "Will Glow the Wisp (itchio)",
-      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
-      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
-      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
-      "originalPrice": 2.99,
-      "currency": "USD",
-      "worthText": "$2.99",
-      "type": "game",
-      "status": "active",
-      "startDate": "2026-12-11T10:38:44.000Z",
-      "endDate": "2027-01-05T23:59:59.000Z",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "sourceUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
       "verified": true
     },
     {
